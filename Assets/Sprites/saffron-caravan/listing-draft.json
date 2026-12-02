@@ -1,0 +1,79 @@
+{
+  "schemaVersion": 1,
+  "title": "Saffron Caravan",
+  "slug": "saffron-caravan",
+  "version": "1.0.0",
+  "category": "2D game assets",
+  "summary": "14 original designs, 17 animations, 496 transparent frames and 2 environments.",
+  "descriptionMarkdown": "Miniature-manuscript animal traders, patterned silks and working caravan mechanisms\n\nOriginal self-contained SVG miniature-manuscript illustration with delicate gold contours, individually drawn paisley and botanical motifs, jewel colours and ornamental textiles; no pixel art\n\n- 14 sprite designs: 11 animated and 3 static.\n- 17 clips and 496 transparent 512 × 512 PNG frames; Timing is specified per clip in pack.json and each atlas JSON.\n- PNG sequences, transparent spritesheets, JSON atlases, APNG previews and editable static SVGs.\n- 2 full-scene illustrated backgrounds.\n- Generator source, interactive local preview and engine import notes included.\n\nSprites are original SVG artwork with programmatic articulated animation. Backgrounds were created with built-in image generation; prompts are included.",
+  "tags": [
+    "2D",
+    "Non-pixel art",
+    "Caravan",
+    "Storybook",
+    "Animation",
+    "Vector"
+  ],
+  "inventory": {
+    "sprites": 14,
+    "animatedSprites": 11,
+    "staticSprites": 3,
+    "animationClips": 17,
+    "loopingClips": 9,
+    "pngAnimationFrames": 496,
+    "spriteSizes": [
+      "512 × 512"
+    ],
+    "fps": [
+      16,
+      24,
+      12
+    ],
+    "clipDurationMs": [
+      2000,
+      1167,
+      1333,
+      1500,
+      1000
+    ],
+    "backgrounds": [
+      {
+        "id": "spice-arcade",
+        "label": "Spice Arcade",
+        "path": "backgrounds/spice-arcade.png",
+        "width": 1920,
+        "height": 1080
+      },
+      {
+        "id": "silken-courtyard",
+        "label": "Silken Courtyard",
+        "path": "backgrounds/silken-courtyard.png",
+        "width": 1920,
+        "height": 1080
+      }
+    ]
+  },
+  "formats": [
+    "SVG",
+    "PNG",
+    "APNG",
+    "JSON"
+  ],
+  "sourceIncluded": true,
+  "creation": {
+    "sprites": "Original editable vector animal silhouettes, articulated limbs, ornamental textile patterns and trade mechanisms; no third-party motifs or embedded bitmap sprites",
+    "backgrounds": "Original generated environments; prompts and provenance in source/image-prompts.json"
+  },
+  "preview": "preview.html",
+  "animatedPreview": "preview/showcase.gif",
+  "screenshots": [
+    "preview/cover.png",
+    "preview/all-assets.png",
+    "backgrounds/spice-arcade.png",
+    "backgrounds/silken-courtyard.png"
+  ],
+  "download": "../saffron-caravan.zip",
+  "cover": "preview/thumbnail.webp",
+  "publicationStatus": "held",
+  "localOnly": true
+}

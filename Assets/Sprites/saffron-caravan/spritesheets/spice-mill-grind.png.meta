@@ -1,0 +1,1794 @@
+fileFormatVersion: 2
+guid: 3d2d6da7f45f507439d200453a2c8356
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 3640382433086105873
+    second: spice-mill-grind_0
+  - first:
+      213: 5105071397277445611
+    second: spice-mill-grind_1
+  - first:
+      213: -673292787238486206
+    second: spice-mill-grind_2
+  - first:
+      213: -2703115487309475257
+    second: spice-mill-grind_3
+  - first:
+      213: -8618116355623650300
+    second: spice-mill-grind_4
+  - first:
+      213: -2474290078784329525
+    second: spice-mill-grind_5
+  - first:
+      213: -5421552356468766208
+    second: spice-mill-grind_6
+  - first:
+      213: -875571359661627609
+    second: spice-mill-grind_7
+  - first:
+      213: 2926739797168207524
+    second: spice-mill-grind_8
+  - first:
+      213: -1099517256891807318
+    second: spice-mill-grind_9
+  - first:
+      213: 4888322634003157616
+    second: spice-mill-grind_10
+  - first:
+      213: -5273607471973734048
+    second: spice-mill-grind_11
+  - first:
+      213: -3231331563056967574
+    second: spice-mill-grind_12
+  - first:
+      213: -7012854632997653367
+    second: spice-mill-grind_13
+  - first:
+      213: 6628100995694767493
+    second: spice-mill-grind_14
+  - first:
+      213: 2380605193012011602
+    second: spice-mill-grind_15
+  - first:
+      213: -2079924583912918829
+    second: spice-mill-grind_16
+  - first:
+      213: 3692620641270093876
+    second: spice-mill-grind_17
+  - first:
+      213: 250348609361760895
+    second: spice-mill-grind_18
+  - first:
+      213: 7763905938468240444
+    second: spice-mill-grind_19
+  - first:
+      213: 2318393990075205444
+    second: spice-mill-grind_20
+  - first:
+      213: -693131770274180937
+    second: spice-mill-grind_21
+  - first:
+      213: -3208071999503231826
+    second: spice-mill-grind_22
+  - first:
+      213: 3712244011864596137
+    second: spice-mill-grind_23
+  - first:
+      213: -6448398860477256695
+    second: spice-mill-grind_24
+  - first:
+      213: -2399416730367719124
+    second: spice-mill-grind_25
+  - first:
+      213: 8760841692501437328
+    second: spice-mill-grind_26
+  - first:
+      213: 808306293056034326
+    second: spice-mill-grind_27
+  - first:
+      213: 8386327504151378748
+    second: spice-mill-grind_28
+  - first:
+      213: -7376223183988044302
+    second: spice-mill-grind_29
+  - first:
+      213: -6195649346983954881
+    second: spice-mill-grind_30
+  - first:
+      213: -6201703798300348108
+    second: spice-mill-grind_31
+  - first:
+      213: -8762915309349199730
+    second: spice-mill-grind_32
+  - first:
+      213: 5583158349545562721
+    second: spice-mill-grind_33
+  - first:
+      213: -5778182259857148800
+    second: spice-mill-grind_34
+  - first:
+      213: 5931864632227973140
+    second: spice-mill-grind_35
+  - first:
+      213: 6362026713004617859
+    second: spice-mill-grind_36
+  - first:
+      213: 8389050203370478800
+    second: spice-mill-grind_37
+  - first:
+      213: 3997246688361252783
+    second: spice-mill-grind_38
+  - first:
+      213: 2802096442645126079
+    second: spice-mill-grind_39
+  - first:
+      213: 2573300129537552064
+    second: spice-mill-grind_40
+  - first:
+      213: 2839964162320920990
+    second: spice-mill-grind_41
+  - first:
+      213: -7806514397715636649
+    second: spice-mill-grind_42
+  - first:
+      213: 7735402135555715418
+    second: spice-mill-grind_43
+  - first:
+      213: 7074928199152607775
+    second: spice-mill-grind_44
+  - first:
+      213: 2890393680752914845
+    second: spice-mill-grind_45
+  - first:
+      213: 3685306805552551118
+    second: spice-mill-grind_46
+  - first:
+      213: -9150970700302095682
+    second: spice-mill-grind_47
+  - first:
+      213: 1615206665618090935
+    second: spice-mill-grind_48
+  - first:
+      213: 7259099825330424878
+    second: spice-mill-grind_49
+  - first:
+      213: -4805141143029782627
+    second: spice-mill-grind_50
+  - first:
+      213: -4913497887741370591
+    second: spice-mill-grind_51
+  - first:
+      213: -5948142847742187824
+    second: spice-mill-grind_52
+  - first:
+      213: 6651224284858723898
+    second: spice-mill-grind_53
+  - first:
+      213: 3474648084196256869
+    second: spice-mill-grind_54
+  - first:
+      213: -4856850477661617805
+    second: spice-mill-grind_55
+  - first:
+      213: -7690757889090653691
+    second: spice-mill-grind_56
+  - first:
+      213: -5021344526220380790
+    second: spice-mill-grind_57
+  - first:
+      213: 2021773593992611147
+    second: spice-mill-grind_58
+  - first:
+      213: 1049746098958215844
+    second: spice-mill-grind_59
+  - first:
+      213: -7473766496755130122
+    second: spice-mill-grind_60
+  - first:
+      213: -5360703860249706684
+    second: spice-mill-grind_61
+  - first:
+      213: 2751565301262794692
+    second: spice-mill-grind_62
+  - first:
+      213: 2701604450533369654
+    second: spice-mill-grind_63
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 1
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: spice-mill-grind_0
+      rect:
+        serializedVersion: 2
+        x: 208
+        y: 2904
+        width: 100
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1196baa098c358230800000000000000
+      internalID: 3640382433086105873
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spice-mill-grind_1
+      rect:
+        serializedVersion: 2
+        x: 720
+        y: 2904
+        width: 100
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bedaab3536bd8d640800000000000000
+      internalID: 5105071397277445611
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spice-mill-grind_2
+      rect:
+        serializedVersion: 2
+        x: 1232
+        y: 2904
+        width: 100
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 24f31daf6cbf7a6f0800000000000000
+      internalID: -673292787238486206
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spice-mill-grind_3
+      rect:
+        serializedVersion: 2
+        x: 1744
+        y: 2904
+        width: 100
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 742df0839ca9c7ad0800000000000000
+      internalID: -2703115487309475257
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spice-mill-grind_4
+      rect:
+        serializedVersion: 2
+        x: 2256
+        y: 2904
+        width: 100
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 40c7116d5dc466880800000000000000
+      internalID: -8618116355623650300
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spice-mill-grind_5
+      rect:
+        serializedVersion: 2
+        x: 2768
+        y: 2904
+        width: 100
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bc869ce584e89add0800000000000000
+      internalID: -2474290078784329525
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spice-mill-grind_6
+      rect:
+        serializedVersion: 2
+        x: 133
+        y: 2660
+        width: 250
+        height: 243
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 00a4f7d3bd6c2c4b0800000000000000
+      internalID: -5421552356468766208
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spice-mill-grind_7
+      rect:
+        serializedVersion: 2
+        x: 645
+        y: 2660
+        width: 250
+        height: 243
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 727ecd3cc7859d3f0800000000000000
+      internalID: -875571359661627609
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spice-mill-grind_8
+      rect:
+        serializedVersion: 2
+        x: 1157
+        y: 2660
+        width: 250
+        height: 243
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4a6b538c65edd9820800000000000000
+      internalID: 2926739797168207524
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spice-mill-grind_9
+      rect:
+        serializedVersion: 2
+        x: 1669
+        y: 2660
+        width: 250
+        height: 243
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aa94d8e51eabdb0f0800000000000000
+      internalID: -1099517256891807318
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spice-mill-grind_10
+      rect:
+        serializedVersion: 2
+        x: 2181
+        y: 2660
+        width: 250
+        height: 243
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0729243498fc6d340800000000000000
+      internalID: 4888322634003157616
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spice-mill-grind_11
+      rect:
+        serializedVersion: 2
+        x: 2693
+        y: 2660
+        width: 250
+        height: 243
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 069e82ce1f160d6b0800000000000000
+      internalID: -5273607471973734048
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spice-mill-grind_12
+      rect:
+        serializedVersion: 2
+        x: 208
+        y: 2392
+        width: 100
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a605b7050110823d0800000000000000
+      internalID: -3231331563056967574
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spice-mill-grind_13
+      rect:
+        serializedVersion: 2
+        x: 720
+        y: 2392
+        width: 100
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 984f8b2fdd55dae90800000000000000
+      internalID: -7012854632997653367
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spice-mill-grind_14
+      rect:
+        serializedVersion: 2
+        x: 1232
+        y: 2392
+        width: 100
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 58dacc70dbebbfb50800000000000000
+      internalID: 6628100995694767493
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spice-mill-grind_15
+      rect:
+        serializedVersion: 2
+        x: 1744
+        y: 2392
+        width: 100
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2526eef5fcb990120800000000000000
+      internalID: 2380605193012011602
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spice-mill-grind_16
+      rect:
+        serializedVersion: 2
+        x: 2256
+        y: 2392
+        width: 100
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3d0b4406c9f9223e0800000000000000
+      internalID: -2079924583912918829
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spice-mill-grind_17
+      rect:
+        serializedVersion: 2
+        x: 2768
+        y: 2392
+        width: 100
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 438dd2da8e2de3330800000000000000
+      internalID: 3692620641270093876
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spice-mill-grind_18
+      rect:
+        serializedVersion: 2
+        x: 133
+        y: 2148
+        width: 250
+        height: 243
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f72550bdbba697300800000000000000
+      internalID: 250348609361760895
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spice-mill-grind_19
+      rect:
+        serializedVersion: 2
+        x: 645
+        y: 2148
+        width: 250
+        height: 243
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c3cf1fbe05feebb60800000000000000
+      internalID: 7763905938468240444
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spice-mill-grind_20
+      rect:
+        serializedVersion: 2
+        x: 1157
+        y: 2148
+        width: 250
+        height: 243
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 44745d3fc079c2020800000000000000
+      internalID: 2318393990075205444
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spice-mill-grind_21
+      rect:
+        serializedVersion: 2
+        x: 1669
+        y: 2148
+        width: 250
+        height: 243
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7b0154ac3508166f0800000000000000
+      internalID: -693131770274180937
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spice-mill-grind_22
+      rect:
+        serializedVersion: 2
+        x: 2181
+        y: 2148
+        width: 250
+        height: 243
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ea49bb77383aa73d0800000000000000
+      internalID: -3208071999503231826
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spice-mill-grind_23
+      rect:
+        serializedVersion: 2
+        x: 2693
+        y: 2148
+        width: 250
+        height: 243
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9ae92cea24a848330800000000000000
+      internalID: 3712244011864596137
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spice-mill-grind_24
+      rect:
+        serializedVersion: 2
+        x: 208
+        y: 1880
+        width: 100
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 90c2837c66fa286a0800000000000000
+      internalID: -6448398860477256695
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spice-mill-grind_25
+      rect:
+        serializedVersion: 2
+        x: 720
+        y: 1880
+        width: 100
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c298d46423f83bed0800000000000000
+      internalID: -2399416730367719124
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spice-mill-grind_26
+      rect:
+        serializedVersion: 2
+        x: 1232
+        y: 1880
+        width: 100
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 09beaf63a13c49970800000000000000
+      internalID: 8760841692501437328
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spice-mill-grind_27
+      rect:
+        serializedVersion: 2
+        x: 1744
+        y: 1880
+        width: 100
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 616515b7a4ea73b00800000000000000
+      internalID: 808306293056034326
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spice-mill-grind_28
+      rect:
+        serializedVersion: 2
+        x: 2256
+        y: 1880
+        width: 100
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c3bf70fae68326470800000000000000
+      internalID: 8386327504151378748
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spice-mill-grind_29
+      rect:
+        serializedVersion: 2
+        x: 2768
+        y: 1880
+        width: 100
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2fd4466581462a990800000000000000
+      internalID: -7376223183988044302
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spice-mill-grind_30
+      rect:
+        serializedVersion: 2
+        x: 133
+        y: 1636
+        width: 250
+        height: 243
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f36f320beb1a40aa0800000000000000
+      internalID: -6195649346983954881
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spice-mill-grind_31
+      rect:
+        serializedVersion: 2
+        x: 645
+        y: 1636
+        width: 250
+        height: 243
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 431fd14e04f1fe9a0800000000000000
+      internalID: -6201703798300348108
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spice-mill-grind_32
+      rect:
+        serializedVersion: 2
+        x: 1157
+        y: 1636
+        width: 250
+        height: 243
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e80a86d34fed36680800000000000000
+      internalID: -8762915309349199730
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spice-mill-grind_33
+      rect:
+        serializedVersion: 2
+        x: 1669
+        y: 1636
+        width: 250
+        height: 243
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1626b6520fc5b7d40800000000000000
+      internalID: 5583158349545562721
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spice-mill-grind_34
+      rect:
+        serializedVersion: 2
+        x: 2181
+        y: 1636
+        width: 250
+        height: 243
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 08430c949d5cfcfa0800000000000000
+      internalID: -5778182259857148800
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spice-mill-grind_35
+      rect:
+        serializedVersion: 2
+        x: 2693
+        y: 1636
+        width: 250
+        height: 243
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 418c6a36477325250800000000000000
+      internalID: 5931864632227973140
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spice-mill-grind_36
+      rect:
+        serializedVersion: 2
+        x: 208
+        y: 1368
+        width: 100
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 380bf2886957a4850800000000000000
+      internalID: 6362026713004617859
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spice-mill-grind_37
+      rect:
+        serializedVersion: 2
+        x: 720
+        y: 1368
+        width: 100
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0dcd0de76b4eb6470800000000000000
+      internalID: 8389050203370478800
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spice-mill-grind_38
+      rect:
+        serializedVersion: 2
+        x: 1232
+        y: 1368
+        width: 100
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fa7016b4fa2197730800000000000000
+      internalID: 3997246688361252783
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spice-mill-grind_39
+      rect:
+        serializedVersion: 2
+        x: 1744
+        y: 1368
+        width: 100
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fbb9f325edb03e620800000000000000
+      internalID: 2802096442645126079
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spice-mill-grind_40
+      rect:
+        serializedVersion: 2
+        x: 2256
+        y: 1368
+        width: 100
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0ce6d8975d236b320800000000000000
+      internalID: 2573300129537552064
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spice-mill-grind_41
+      rect:
+        serializedVersion: 2
+        x: 2768
+        y: 1368
+        width: 100
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e917afddb54996720800000000000000
+      internalID: 2839964162320920990
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spice-mill-grind_42
+      rect:
+        serializedVersion: 2
+        x: 133
+        y: 1124
+        width: 250
+        height: 243
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 75edf261480b9a390800000000000000
+      internalID: -7806514397715636649
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spice-mill-grind_43
+      rect:
+        serializedVersion: 2
+        x: 645
+        y: 1124
+        width: 250
+        height: 243
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a51b894224ba95b60800000000000000
+      internalID: 7735402135555715418
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spice-mill-grind_44
+      rect:
+        serializedVersion: 2
+        x: 1157
+        y: 1124
+        width: 250
+        height: 243
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f12a2e966b13f2260800000000000000
+      internalID: 7074928199152607775
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spice-mill-grind_45
+      rect:
+        serializedVersion: 2
+        x: 1669
+        y: 1124
+        width: 250
+        height: 243
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d91bf4a1dbdbc1820800000000000000
+      internalID: 2890393680752914845
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spice-mill-grind_46
+      rect:
+        serializedVersion: 2
+        x: 2181
+        y: 1124
+        width: 250
+        height: 243
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ec41a499307d42330800000000000000
+      internalID: 3685306805552551118
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spice-mill-grind_47
+      rect:
+        serializedVersion: 2
+        x: 2693
+        y: 1124
+        width: 250
+        height: 243
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eba6c7ac1a8310180800000000000000
+      internalID: -9150970700302095682
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spice-mill-grind_48
+      rect:
+        serializedVersion: 2
+        x: 208
+        y: 856
+        width: 100
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7bb620797ed5a6610800000000000000
+      internalID: 1615206665618090935
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spice-mill-grind_49
+      rect:
+        serializedVersion: 2
+        x: 720
+        y: 856
+        width: 100
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e2c8beda4d08db460800000000000000
+      internalID: 7259099825330424878
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spice-mill-grind_50
+      rect:
+        serializedVersion: 2
+        x: 1232
+        y: 856
+        width: 100
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d976812d695b05db0800000000000000
+      internalID: -4805141143029782627
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spice-mill-grind_51
+      rect:
+        serializedVersion: 2
+        x: 1744
+        y: 856
+        width: 100
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 12f1b8434bfbfcbb0800000000000000
+      internalID: -4913497887741370591
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spice-mill-grind_52
+      rect:
+        serializedVersion: 2
+        x: 2256
+        y: 856
+        width: 100
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0d6eb073893f37da0800000000000000
+      internalID: -5948142847742187824
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spice-mill-grind_53
+      rect:
+        serializedVersion: 2
+        x: 2768
+        y: 856
+        width: 100
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a3ea4745f35ed4c50800000000000000
+      internalID: 6651224284858723898
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spice-mill-grind_54
+      rect:
+        serializedVersion: 2
+        x: 133
+        y: 612
+        width: 250
+        height: 243
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 56c620ae50e683030800000000000000
+      internalID: 3474648084196256869
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spice-mill-grind_55
+      rect:
+        serializedVersion: 2
+        x: 645
+        y: 612
+        width: 250
+        height: 243
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3710bc72930099cb0800000000000000
+      internalID: -4856850477661617805
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spice-mill-grind_56
+      rect:
+        serializedVersion: 2
+        x: 1157
+        y: 612
+        width: 250
+        height: 243
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 502f73f7270f44590800000000000000
+      internalID: -7690757889090653691
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spice-mill-grind_57
+      rect:
+        serializedVersion: 2
+        x: 1669
+        y: 612
+        width: 250
+        height: 243
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a8538c3f1c9905ab0800000000000000
+      internalID: -5021344526220380790
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spice-mill-grind_58
+      rect:
+        serializedVersion: 2
+        x: 2181
+        y: 612
+        width: 250
+        height: 243
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b45c1363f58ce0c10800000000000000
+      internalID: 2021773593992611147
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spice-mill-grind_59
+      rect:
+        serializedVersion: 2
+        x: 2693
+        y: 612
+        width: 250
+        height: 243
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4aaa1c4e382719e00800000000000000
+      internalID: 1049746098958215844
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spice-mill-grind_60
+      rect:
+        serializedVersion: 2
+        x: 208
+        y: 344
+        width: 100
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6f0e1ba08f8d74890800000000000000
+      internalID: -7473766496755130122
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spice-mill-grind_61
+      rect:
+        serializedVersion: 2
+        x: 720
+        y: 344
+        width: 100
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 44f30c7cd34fa95b0800000000000000
+      internalID: -5360703860249706684
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spice-mill-grind_62
+      rect:
+        serializedVersion: 2
+        x: 133
+        y: 100
+        width: 250
+        height: 243
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4cf3f0620168f2620800000000000000
+      internalID: 2751565301262794692
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spice-mill-grind_63
+      rect:
+        serializedVersion: 2
+        x: 645
+        y: 100
+        width: 250
+        height: 243
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 637e7ad1fe60e7520800000000000000
+      internalID: 2701604450533369654
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      spice-mill-grind_0: 3640382433086105873
+      spice-mill-grind_1: 5105071397277445611
+      spice-mill-grind_10: 4888322634003157616
+      spice-mill-grind_11: -5273607471973734048
+      spice-mill-grind_12: -3231331563056967574
+      spice-mill-grind_13: -7012854632997653367
+      spice-mill-grind_14: 6628100995694767493
+      spice-mill-grind_15: 2380605193012011602
+      spice-mill-grind_16: -2079924583912918829
+      spice-mill-grind_17: 3692620641270093876
+      spice-mill-grind_18: 250348609361760895
+      spice-mill-grind_19: 7763905938468240444
+      spice-mill-grind_2: -673292787238486206
+      spice-mill-grind_20: 2318393990075205444
+      spice-mill-grind_21: -693131770274180937
+      spice-mill-grind_22: -3208071999503231826
+      spice-mill-grind_23: 3712244011864596137
+      spice-mill-grind_24: -6448398860477256695
+      spice-mill-grind_25: -2399416730367719124
+      spice-mill-grind_26: 8760841692501437328
+      spice-mill-grind_27: 808306293056034326
+      spice-mill-grind_28: 8386327504151378748
+      spice-mill-grind_29: -7376223183988044302
+      spice-mill-grind_3: -2703115487309475257
+      spice-mill-grind_30: -6195649346983954881
+      spice-mill-grind_31: -6201703798300348108
+      spice-mill-grind_32: -8762915309349199730
+      spice-mill-grind_33: 5583158349545562721
+      spice-mill-grind_34: -5778182259857148800
+      spice-mill-grind_35: 5931864632227973140
+      spice-mill-grind_36: 6362026713004617859
+      spice-mill-grind_37: 8389050203370478800
+      spice-mill-grind_38: 3997246688361252783
+      spice-mill-grind_39: 2802096442645126079
+      spice-mill-grind_4: -8618116355623650300
+      spice-mill-grind_40: 2573300129537552064
+      spice-mill-grind_41: 2839964162320920990
+      spice-mill-grind_42: -7806514397715636649
+      spice-mill-grind_43: 7735402135555715418
+      spice-mill-grind_44: 7074928199152607775
+      spice-mill-grind_45: 2890393680752914845
+      spice-mill-grind_46: 3685306805552551118
+      spice-mill-grind_47: -9150970700302095682
+      spice-mill-grind_48: 1615206665618090935
+      spice-mill-grind_49: 7259099825330424878
+      spice-mill-grind_5: -2474290078784329525
+      spice-mill-grind_50: -4805141143029782627
+      spice-mill-grind_51: -4913497887741370591
+      spice-mill-grind_52: -5948142847742187824
+      spice-mill-grind_53: 6651224284858723898
+      spice-mill-grind_54: 3474648084196256869
+      spice-mill-grind_55: -4856850477661617805
+      spice-mill-grind_56: -7690757889090653691
+      spice-mill-grind_57: -5021344526220380790
+      spice-mill-grind_58: 2021773593992611147
+      spice-mill-grind_59: 1049746098958215844
+      spice-mill-grind_6: -5421552356468766208
+      spice-mill-grind_60: -7473766496755130122
+      spice-mill-grind_61: -5360703860249706684
+      spice-mill-grind_62: 2751565301262794692
+      spice-mill-grind_63: 2701604450533369654
+      spice-mill-grind_7: -875571359661627609
+      spice-mill-grind_8: 2926739797168207524
+      spice-mill-grind_9: -1099517256891807318
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

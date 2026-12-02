@@ -1,0 +1,858 @@
+fileFormatVersion: 2
+guid: b6ba79dfcb0b5a5458697574f9b543b1
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -602745657875972072
+    second: dune-porter-unload_0
+  - first:
+      213: 8852210531031677429
+    second: dune-porter-unload_1
+  - first:
+      213: -2865476820370316711
+    second: dune-porter-unload_2
+  - first:
+      213: 7196777021032692265
+    second: dune-porter-unload_3
+  - first:
+      213: -6616429439527183047
+    second: dune-porter-unload_4
+  - first:
+      213: -6867617039486418242
+    second: dune-porter-unload_5
+  - first:
+      213: 5793988098100431857
+    second: dune-porter-unload_6
+  - first:
+      213: 5445219630406884499
+    second: dune-porter-unload_7
+  - first:
+      213: -7590064946128325661
+    second: dune-porter-unload_8
+  - first:
+      213: 8151265129566411977
+    second: dune-porter-unload_9
+  - first:
+      213: 7863708384632310147
+    second: dune-porter-unload_10
+  - first:
+      213: 8433081658050823549
+    second: dune-porter-unload_11
+  - first:
+      213: 6342199595644081572
+    second: dune-porter-unload_12
+  - first:
+      213: 160261998659349347
+    second: dune-porter-unload_13
+  - first:
+      213: -6373529988175991202
+    second: dune-porter-unload_14
+  - first:
+      213: -4080549050689997480
+    second: dune-porter-unload_15
+  - first:
+      213: 9195257334825824096
+    second: dune-porter-unload_16
+  - first:
+      213: 3687431743979834650
+    second: dune-porter-unload_17
+  - first:
+      213: 9082498546926372704
+    second: dune-porter-unload_18
+  - first:
+      213: 4077411261467550838
+    second: dune-porter-unload_19
+  - first:
+      213: 7297875749492852510
+    second: dune-porter-unload_20
+  - first:
+      213: 4834166862914212084
+    second: dune-porter-unload_21
+  - first:
+      213: -4842108465426070077
+    second: dune-porter-unload_22
+  - first:
+      213: 4816027389954405531
+    second: dune-porter-unload_23
+  - first:
+      213: 2743450463370461166
+    second: dune-porter-unload_24
+  - first:
+      213: 1171972122819777919
+    second: dune-porter-unload_25
+  - first:
+      213: 7734437037670165160
+    second: dune-porter-unload_26
+  - first:
+      213: 3485593628991337081
+    second: dune-porter-unload_27
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 1
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 1
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: 12
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: dune-porter-unload_0
+      rect:
+        serializedVersion: 2
+        x: 72
+        y: 2134
+        width: 366
+        height: 342
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 810c464840e92a7f0800000000000000
+      internalID: -602745657875972072
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dune-porter-unload_1
+      rect:
+        serializedVersion: 2
+        x: 581
+        y: 2134
+        width: 369
+        height: 341
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5f97d13b39e59da70800000000000000
+      internalID: 8852210531031677429
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dune-porter-unload_2
+      rect:
+        serializedVersion: 2
+        x: 1090
+        y: 2134
+        width: 372
+        height: 341
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 95226b98308cb38d0800000000000000
+      internalID: -2865476820370316711
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dune-porter-unload_3
+      rect:
+        serializedVersion: 2
+        x: 1600
+        y: 2134
+        width: 374
+        height: 341
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 92af85a029610e360800000000000000
+      internalID: 7196777021032692265
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dune-porter-unload_4
+      rect:
+        serializedVersion: 2
+        x: 2111
+        y: 2134
+        width: 375
+        height: 340
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 93d9b87ea78bd24a0800000000000000
+      internalID: -6616429439527183047
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dune-porter-unload_5
+      rect:
+        serializedVersion: 2
+        x: 2623
+        y: 2134
+        width: 375
+        height: 340
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eb20ef350b251b0a0800000000000000
+      internalID: -6867617039486418242
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dune-porter-unload_6
+      rect:
+        serializedVersion: 2
+        x: 63
+        y: 1622
+        width: 375
+        height: 340
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1fb0e143a71686050800000000000000
+      internalID: 5793988098100431857
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dune-porter-unload_7
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 1622
+        width: 374
+        height: 340
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 39cd262676e419b40800000000000000
+      internalID: 5445219630406884499
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dune-porter-unload_8
+      rect:
+        serializedVersion: 2
+        x: 1090
+        y: 1622
+        width: 371
+        height: 340
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3e370e7352caaa690800000000000000
+      internalID: -7590064946128325661
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dune-porter-unload_9
+      rect:
+        serializedVersion: 2
+        x: 1604
+        y: 1622
+        width: 369
+        height: 340
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9cc95d5b27c1f1170800000000000000
+      internalID: 8151265129566411977
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dune-porter-unload_10
+      rect:
+        serializedVersion: 2
+        x: 2119
+        y: 1622
+        width: 366
+        height: 340
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3890543bc11812d60800000000000000
+      internalID: 7863708384632310147
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dune-porter-unload_11
+      rect:
+        serializedVersion: 2
+        x: 2635
+        y: 1622
+        width: 362
+        height: 340
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d754bfd6613580570800000000000000
+      internalID: 8433081658050823549
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dune-porter-unload_12
+      rect:
+        serializedVersion: 2
+        x: 78
+        y: 1110
+        width: 359
+        height: 341
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4a5ddf80ee4040850800000000000000
+      internalID: 6342199595644081572
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dune-porter-unload_13
+      rect:
+        serializedVersion: 2
+        x: 594
+        y: 1110
+        width: 355
+        height: 341
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 36ba51d407d593200800000000000000
+      internalID: 160261998659349347
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dune-porter-unload_14
+      rect:
+        serializedVersion: 2
+        x: 1110
+        y: 1110
+        width: 351
+        height: 341
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e5e68718e3cac87a0800000000000000
+      internalID: -6373529988175991202
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dune-porter-unload_15
+      rect:
+        serializedVersion: 2
+        x: 1625
+        y: 1110
+        width: 348
+        height: 341
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 855b011124afe57c0800000000000000
+      internalID: -4080549050689997480
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dune-porter-unload_16
+      rect:
+        serializedVersion: 2
+        x: 2139
+        y: 1110
+        width: 346
+        height: 342
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 06f2994d3dd1c9f70800000000000000
+      internalID: 9195257334825824096
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dune-porter-unload_17
+      rect:
+        serializedVersion: 2
+        x: 2653
+        y: 1110
+        width: 344
+        height: 342
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a1dca6162a36c2330800000000000000
+      internalID: 3687431743979834650
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dune-porter-unload_18
+      rect:
+        serializedVersion: 2
+        x: 94
+        y: 598
+        width: 343
+        height: 342
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0674c8aae448b0e70800000000000000
+      internalID: 9082498546926372704
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dune-porter-unload_19
+      rect:
+        serializedVersion: 2
+        x: 606
+        y: 598
+        width: 343
+        height: 342
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 67463f270ffd59830800000000000000
+      internalID: 4077411261467550838
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dune-porter-unload_20
+      rect:
+        serializedVersion: 2
+        x: 1117
+        y: 598
+        width: 343
+        height: 342
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e17857f0453474560800000000000000
+      internalID: 7297875749492852510
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dune-porter-unload_21
+      rect:
+        serializedVersion: 2
+        x: 1628
+        y: 598
+        width: 344
+        height: 342
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4f057f83629661340800000000000000
+      internalID: 4834166862914212084
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dune-porter-unload_22
+      rect:
+        serializedVersion: 2
+        x: 2137
+        y: 598
+        width: 347
+        height: 342
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3c50e5a51006dccb0800000000000000
+      internalID: -4842108465426070077
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dune-porter-unload_23
+      rect:
+        serializedVersion: 2
+        x: 2646
+        y: 598
+        width: 350
+        height: 341
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b94b8ce0567f5d240800000000000000
+      internalID: 4816027389954405531
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dune-porter-unload_24
+      rect:
+        serializedVersion: 2
+        x: 82
+        y: 86
+        width: 354
+        height: 341
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eefb31839a1b21620800000000000000
+      internalID: 2743450463370461166
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dune-porter-unload_25
+      rect:
+        serializedVersion: 2
+        x: 591
+        y: 86
+        width: 357
+        height: 341
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f755553bf6ea34010800000000000000
+      internalID: 1171972122819777919
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dune-porter-unload_26
+      rect:
+        serializedVersion: 2
+        x: 1099
+        y: 86
+        width: 361
+        height: 341
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8aa64f7c18d365b60800000000000000
+      internalID: 7734437037670165160
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dune-porter-unload_27
+      rect:
+        serializedVersion: 2
+        x: 1608
+        y: 86
+        width: 364
+        height: 340
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 972b46720f05f5030800000000000000
+      internalID: 3485593628991337081
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      dune-porter-unload_0: -602745657875972072
+      dune-porter-unload_1: 8852210531031677429
+      dune-porter-unload_10: 7863708384632310147
+      dune-porter-unload_11: 8433081658050823549
+      dune-porter-unload_12: 6342199595644081572
+      dune-porter-unload_13: 160261998659349347
+      dune-porter-unload_14: -6373529988175991202
+      dune-porter-unload_15: -4080549050689997480
+      dune-porter-unload_16: 9195257334825824096
+      dune-porter-unload_17: 3687431743979834650
+      dune-porter-unload_18: 9082498546926372704
+      dune-porter-unload_19: 4077411261467550838
+      dune-porter-unload_2: -2865476820370316711
+      dune-porter-unload_20: 7297875749492852510
+      dune-porter-unload_21: 4834166862914212084
+      dune-porter-unload_22: -4842108465426070077
+      dune-porter-unload_23: 4816027389954405531
+      dune-porter-unload_24: 2743450463370461166
+      dune-porter-unload_25: 1171972122819777919
+      dune-porter-unload_26: 7734437037670165160
+      dune-porter-unload_27: 3485593628991337081
+      dune-porter-unload_3: 7196777021032692265
+      dune-porter-unload_4: -6616429439527183047
+      dune-porter-unload_5: -6867617039486418242
+      dune-porter-unload_6: 5793988098100431857
+      dune-porter-unload_7: 5445219630406884499
+      dune-porter-unload_8: -7590064946128325661
+      dune-porter-unload_9: 8151265129566411977
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

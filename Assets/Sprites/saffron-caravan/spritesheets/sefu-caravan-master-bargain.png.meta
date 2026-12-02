@@ -1,0 +1,1248 @@
+fileFormatVersion: 2
+guid: 8b3ef48747c48b748ad04113098cfb5d
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 8255434150106368317
+    second: sefu-caravan-master-bargain_0
+  - first:
+      213: 4010882770981676981
+    second: sefu-caravan-master-bargain_1
+  - first:
+      213: -8179789522874681639
+    second: sefu-caravan-master-bargain_2
+  - first:
+      213: -8868817931487322539
+    second: sefu-caravan-master-bargain_3
+  - first:
+      213: 380294307511596465
+    second: sefu-caravan-master-bargain_4
+  - first:
+      213: -5218691047373871233
+    second: sefu-caravan-master-bargain_5
+  - first:
+      213: -4891109497144174965
+    second: sefu-caravan-master-bargain_6
+  - first:
+      213: 6103771831022319525
+    second: sefu-caravan-master-bargain_7
+  - first:
+      213: -1177120895667154295
+    second: sefu-caravan-master-bargain_8
+  - first:
+      213: 4411836809721372978
+    second: sefu-caravan-master-bargain_9
+  - first:
+      213: -176497424126498645
+    second: sefu-caravan-master-bargain_10
+  - first:
+      213: 3559123615967000427
+    second: sefu-caravan-master-bargain_11
+  - first:
+      213: 2438227961303277106
+    second: sefu-caravan-master-bargain_12
+  - first:
+      213: 7330775619605427336
+    second: sefu-caravan-master-bargain_13
+  - first:
+      213: 8961475689815424771
+    second: sefu-caravan-master-bargain_14
+  - first:
+      213: 2678693874099631662
+    second: sefu-caravan-master-bargain_15
+  - first:
+      213: 4836872779757344535
+    second: sefu-caravan-master-bargain_16
+  - first:
+      213: 7528148624675971226
+    second: sefu-caravan-master-bargain_17
+  - first:
+      213: 3046212269454730540
+    second: sefu-caravan-master-bargain_18
+  - first:
+      213: -2419248873565708950
+    second: sefu-caravan-master-bargain_19
+  - first:
+      213: 6915286895705090121
+    second: sefu-caravan-master-bargain_20
+  - first:
+      213: 6905016656971915915
+    second: sefu-caravan-master-bargain_21
+  - first:
+      213: 644922485343985506
+    second: sefu-caravan-master-bargain_22
+  - first:
+      213: -4334435680679425867
+    second: sefu-caravan-master-bargain_23
+  - first:
+      213: 3749390678181117679
+    second: sefu-caravan-master-bargain_24
+  - first:
+      213: -8672744208073390415
+    second: sefu-caravan-master-bargain_25
+  - first:
+      213: 6914533705693249008
+    second: sefu-caravan-master-bargain_26
+  - first:
+      213: 5400313063661352019
+    second: sefu-caravan-master-bargain_27
+  - first:
+      213: 3760669197964491648
+    second: sefu-caravan-master-bargain_28
+  - first:
+      213: 4815144778295267191
+    second: sefu-caravan-master-bargain_29
+  - first:
+      213: 3716552955142871775
+    second: sefu-caravan-master-bargain_30
+  - first:
+      213: 7813220716827148896
+    second: sefu-caravan-master-bargain_31
+  - first:
+      213: -4499243416496796133
+    second: sefu-caravan-master-bargain_32
+  - first:
+      213: 4700529922378537089
+    second: sefu-caravan-master-bargain_33
+  - first:
+      213: -1352491399719585522
+    second: sefu-caravan-master-bargain_34
+  - first:
+      213: -610548601892871092
+    second: sefu-caravan-master-bargain_35
+  - first:
+      213: -3221413885208491495
+    second: sefu-caravan-master-bargain_36
+  - first:
+      213: -6125079242235633307
+    second: sefu-caravan-master-bargain_37
+  - first:
+      213: 7735148451231849238
+    second: sefu-caravan-master-bargain_38
+  - first:
+      213: 7305130180546550527
+    second: sefu-caravan-master-bargain_39
+  - first:
+      213: 3262089638273519816
+    second: sefu-caravan-master-bargain_40
+  - first:
+      213: 562738074572708187
+    second: sefu-caravan-master-bargain_41
+  - first:
+      213: -4906957183578546433
+    second: sefu-caravan-master-bargain_42
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 1
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: sefu-caravan-master-bargain_0
+      rect:
+        serializedVersion: 2
+        x: 98
+        y: 2128
+        width: 262
+        height: 351
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d3908bfce91319270800000000000000
+      internalID: 8255434150106368317
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sefu-caravan-master-bargain_1
+      rect:
+        serializedVersion: 2
+        x: 610
+        y: 2128
+        width: 264
+        height: 350
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5b7e81031a489a730800000000000000
+      internalID: 4010882770981676981
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sefu-caravan-master-bargain_2
+      rect:
+        serializedVersion: 2
+        x: 1123
+        y: 2128
+        width: 264
+        height: 350
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9d6b79f64cc8b7e80800000000000000
+      internalID: -8179789522874681639
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sefu-caravan-master-bargain_3
+      rect:
+        serializedVersion: 2
+        x: 1635
+        y: 2128
+        width: 265
+        height: 350
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 55e55109411abe480800000000000000
+      internalID: -8868817931487322539
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sefu-caravan-master-bargain_4
+      rect:
+        serializedVersion: 2
+        x: 2148
+        y: 2128
+        width: 265
+        height: 350
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1b5f45568a3174500800000000000000
+      internalID: 380294307511596465
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sefu-caravan-master-bargain_5
+      rect:
+        serializedVersion: 2
+        x: 2660
+        y: 2128
+        width: 266
+        height: 350
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f77e4c8642c7397b0800000000000000
+      internalID: -5218691047373871233
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sefu-caravan-master-bargain_6
+      rect:
+        serializedVersion: 2
+        x: 100
+        y: 1616
+        width: 247
+        height: 350
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b869e2993d94f1cb0800000000000000
+      internalID: -4891109497144174965
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sefu-caravan-master-bargain_7
+      rect:
+        serializedVersion: 2
+        x: 330
+        y: 1811
+        width: 37
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5a7fe122424f4b450800000000000000
+      internalID: 6103771831022319525
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sefu-caravan-master-bargain_8
+      rect:
+        serializedVersion: 2
+        x: 612
+        y: 1616
+        width: 251
+        height: 350
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 982d11438c60aafe0800000000000000
+      internalID: -1177120895667154295
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sefu-caravan-master-bargain_9
+      rect:
+        serializedVersion: 2
+        x: 843
+        y: 1814
+        width: 36
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2316f6a143ef93d30800000000000000
+      internalID: 4411836809721372978
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sefu-caravan-master-bargain_10
+      rect:
+        serializedVersion: 2
+        x: 1123
+        y: 1616
+        width: 255
+        height: 350
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ba82b232784fc8df0800000000000000
+      internalID: -176497424126498645
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sefu-caravan-master-bargain_11
+      rect:
+        serializedVersion: 2
+        x: 1356
+        y: 1817
+        width: 36
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b67ba69521c846130800000000000000
+      internalID: 3559123615967000427
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sefu-caravan-master-bargain_12
+      rect:
+        serializedVersion: 2
+        x: 1635
+        y: 1616
+        width: 258
+        height: 350
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 23e18ea996356d120800000000000000
+      internalID: 2438227961303277106
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sefu-caravan-master-bargain_13
+      rect:
+        serializedVersion: 2
+        x: 1869
+        y: 1820
+        width: 36
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 884fcaef5952cb560800000000000000
+      internalID: 7330775619605427336
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sefu-caravan-master-bargain_14
+      rect:
+        serializedVersion: 2
+        x: 2146
+        y: 1616
+        width: 261
+        height: 350
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 30f3fb2f8ae8d5c70800000000000000
+      internalID: 8961475689815424771
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sefu-caravan-master-bargain_15
+      rect:
+        serializedVersion: 2
+        x: 2381
+        y: 1822
+        width: 36
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e2639bbd2e1ac2520800000000000000
+      internalID: 2678693874099631662
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sefu-caravan-master-bargain_16
+      rect:
+        serializedVersion: 2
+        x: 2658
+        y: 1616
+        width: 262
+        height: 350
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 71751359a26002340800000000000000
+      internalID: 4836872779757344535
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sefu-caravan-master-bargain_17
+      rect:
+        serializedVersion: 2
+        x: 2894
+        y: 1824
+        width: 35
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a90282ec94b597860800000000000000
+      internalID: 7528148624675971226
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sefu-caravan-master-bargain_18
+      rect:
+        serializedVersion: 2
+        x: 97
+        y: 1104
+        width: 265
+        height: 351
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c2529476be1564a20800000000000000
+      internalID: 3046212269454730540
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sefu-caravan-master-bargain_19
+      rect:
+        serializedVersion: 2
+        x: 334
+        y: 1313
+        width: 36
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a6d1adb97f91d6ed0800000000000000
+      internalID: -2419248873565708950
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sefu-caravan-master-bargain_20
+      rect:
+        serializedVersion: 2
+        x: 609
+        y: 1104
+        width: 265
+        height: 351
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9486a6afac808ff50800000000000000
+      internalID: 6915286895705090121
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sefu-caravan-master-bargain_21
+      rect:
+        serializedVersion: 2
+        x: 846
+        y: 1314
+        width: 36
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b8267fea01c83df50800000000000000
+      internalID: 6905016656971915915
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sefu-caravan-master-bargain_22
+      rect:
+        serializedVersion: 2
+        x: 1120
+        y: 1104
+        width: 266
+        height: 351
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 26f179e559933f800800000000000000
+      internalID: 644922485343985506
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sefu-caravan-master-bargain_23
+      rect:
+        serializedVersion: 2
+        x: 1358
+        y: 1314
+        width: 36
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5b8035796bdf8d3c0800000000000000
+      internalID: -4334435680679425867
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sefu-caravan-master-bargain_24
+      rect:
+        serializedVersion: 2
+        x: 1632
+        y: 1104
+        width: 266
+        height: 352
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fee7529e4f2880430800000000000000
+      internalID: 3749390678181117679
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sefu-caravan-master-bargain_25
+      rect:
+        serializedVersion: 2
+        x: 1870
+        y: 1314
+        width: 36
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1b685f9c71934a780800000000000000
+      internalID: -8672744208073390415
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sefu-caravan-master-bargain_26
+      rect:
+        serializedVersion: 2
+        x: 2143
+        y: 1104
+        width: 265
+        height: 352
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0fdbf4345cb55ff50800000000000000
+      internalID: 6914533705693249008
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sefu-caravan-master-bargain_27
+      rect:
+        serializedVersion: 2
+        x: 2382
+        y: 1313
+        width: 35
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 354bf6b8e14c1fa40800000000000000
+      internalID: 5400313063661352019
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sefu-caravan-master-bargain_28
+      rect:
+        serializedVersion: 2
+        x: 2655
+        y: 1104
+        width: 264
+        height: 352
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 08b3d6ee5b4903430800000000000000
+      internalID: 3760669197964491648
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sefu-caravan-master-bargain_29
+      rect:
+        serializedVersion: 2
+        x: 2893
+        y: 1312
+        width: 36
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 77fcd540aa4d2d240800000000000000
+      internalID: 4815144778295267191
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sefu-caravan-master-bargain_30
+      rect:
+        serializedVersion: 2
+        x: 95
+        y: 592
+        width: 262
+        height: 352
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fda1838b839d39330800000000000000
+      internalID: 3716552955142871775
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sefu-caravan-master-bargain_31
+      rect:
+        serializedVersion: 2
+        x: 333
+        y: 798
+        width: 36
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 062843288d22e6c60800000000000000
+      internalID: 7813220716827148896
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sefu-caravan-master-bargain_32
+      rect:
+        serializedVersion: 2
+        x: 607
+        y: 592
+        width: 259
+        height: 352
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b1e81b163f97f81c0800000000000000
+      internalID: -4499243416496796133
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sefu-caravan-master-bargain_33
+      rect:
+        serializedVersion: 2
+        x: 844
+        y: 796
+        width: 36
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 18897775f03ab3140800000000000000
+      internalID: 4700529922378537089
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sefu-caravan-master-bargain_34
+      rect:
+        serializedVersion: 2
+        x: 1119
+        y: 592
+        width: 256
+        height: 353
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e0971fddc3cfa3de0800000000000000
+      internalID: -1352491399719585522
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sefu-caravan-master-bargain_35
+      rect:
+        serializedVersion: 2
+        x: 1355
+        y: 793
+        width: 36
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c44601a0845e687f0800000000000000
+      internalID: -610548601892871092
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sefu-caravan-master-bargain_36
+      rect:
+        serializedVersion: 2
+        x: 1631
+        y: 592
+        width: 272
+        height: 352
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 91a03a1a32d3b43d0800000000000000
+      internalID: -3221413885208491495
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sefu-caravan-master-bargain_37
+      rect:
+        serializedVersion: 2
+        x: 2143
+        y: 592
+        width: 271
+        height: 352
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5612d6991e85ffaa0800000000000000
+      internalID: -6125079242235633307
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sefu-caravan-master-bargain_38
+      rect:
+        serializedVersion: 2
+        x: 2656
+        y: 592
+        width: 269
+        height: 352
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 61b5698a884c85b60800000000000000
+      internalID: 7735148451231849238
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sefu-caravan-master-bargain_39
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 80
+        width: 268
+        height: 352
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ffa5679e139016560800000000000000
+      internalID: 7305130180546550527
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sefu-caravan-master-bargain_40
+      rect:
+        serializedVersion: 2
+        x: 609
+        y: 80
+        width: 266
+        height: 351
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8c096c22e35454d20800000000000000
+      internalID: 3262089638273519816
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sefu-caravan-master-bargain_41
+      rect:
+        serializedVersion: 2
+        x: 1121
+        y: 80
+        width: 265
+        height: 351
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b595e7c1c4f3fc700800000000000000
+      internalID: 562738074572708187
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sefu-caravan-master-bargain_42
+      rect:
+        serializedVersion: 2
+        x: 1634
+        y: 80
+        width: 262
+        height: 351
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ffedfb0907cf6ebb0800000000000000
+      internalID: -4906957183578546433
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      sefu-caravan-master-bargain_0: 8255434150106368317
+      sefu-caravan-master-bargain_1: 4010882770981676981
+      sefu-caravan-master-bargain_10: -176497424126498645
+      sefu-caravan-master-bargain_11: 3559123615967000427
+      sefu-caravan-master-bargain_12: 2438227961303277106
+      sefu-caravan-master-bargain_13: 7330775619605427336
+      sefu-caravan-master-bargain_14: 8961475689815424771
+      sefu-caravan-master-bargain_15: 2678693874099631662
+      sefu-caravan-master-bargain_16: 4836872779757344535
+      sefu-caravan-master-bargain_17: 7528148624675971226
+      sefu-caravan-master-bargain_18: 3046212269454730540
+      sefu-caravan-master-bargain_19: -2419248873565708950
+      sefu-caravan-master-bargain_2: -8179789522874681639
+      sefu-caravan-master-bargain_20: 6915286895705090121
+      sefu-caravan-master-bargain_21: 6905016656971915915
+      sefu-caravan-master-bargain_22: 644922485343985506
+      sefu-caravan-master-bargain_23: -4334435680679425867
+      sefu-caravan-master-bargain_24: 3749390678181117679
+      sefu-caravan-master-bargain_25: -8672744208073390415
+      sefu-caravan-master-bargain_26: 6914533705693249008
+      sefu-caravan-master-bargain_27: 5400313063661352019
+      sefu-caravan-master-bargain_28: 3760669197964491648
+      sefu-caravan-master-bargain_29: 4815144778295267191
+      sefu-caravan-master-bargain_3: -8868817931487322539
+      sefu-caravan-master-bargain_30: 3716552955142871775
+      sefu-caravan-master-bargain_31: 7813220716827148896
+      sefu-caravan-master-bargain_32: -4499243416496796133
+      sefu-caravan-master-bargain_33: 4700529922378537089
+      sefu-caravan-master-bargain_34: -1352491399719585522
+      sefu-caravan-master-bargain_35: -610548601892871092
+      sefu-caravan-master-bargain_36: -3221413885208491495
+      sefu-caravan-master-bargain_37: -6125079242235633307
+      sefu-caravan-master-bargain_38: 7735148451231849238
+      sefu-caravan-master-bargain_39: 7305130180546550527
+      sefu-caravan-master-bargain_4: 380294307511596465
+      sefu-caravan-master-bargain_40: 3262089638273519816
+      sefu-caravan-master-bargain_41: 562738074572708187
+      sefu-caravan-master-bargain_42: -4906957183578546433
+      sefu-caravan-master-bargain_5: -5218691047373871233
+      sefu-caravan-master-bargain_6: -4891109497144174965
+      sefu-caravan-master-bargain_7: 6103771831022319525
+      sefu-caravan-master-bargain_8: -1177120895667154295
+      sefu-caravan-master-bargain_9: 4411836809721372978
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

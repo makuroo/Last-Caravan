@@ -1,0 +1,303 @@
+{
+  "schemaVersion": 1,
+  "ok": true,
+  "assets": 14,
+  "staticAssets": 3,
+  "animatedAssets": 11,
+  "clips": 17,
+  "frames": 496,
+  "failures": [],
+  "warnings": [],
+  "clipChecks": [
+    {
+      "id": "sefu-caravan-master/walk",
+      "frames": 32,
+      "distinctFrames": 32,
+      "width": 512,
+      "height": 512,
+      "transparent": true,
+      "bounds": {
+        "minX": 93,
+        "minY": 80,
+        "maxX": 347,
+        "maxY": 431
+      },
+      "atlasMatchesFrames": true,
+      "meanAdjacentDelta": 1.4848,
+      "loopWrapDelta": 2.0183
+    },
+    {
+      "id": "sefu-caravan-master/bargain",
+      "frames": 28,
+      "distinctFrames": 27,
+      "width": 512,
+      "height": 512,
+      "transparent": true,
+      "bounds": {
+        "minX": 96,
+        "minY": 80,
+        "maxX": 368,
+        "maxY": 430
+      },
+      "atlasMatchesFrames": true,
+      "meanAdjacentDelta": 0.9922,
+      "loopWrapDelta": 0
+    },
+    {
+      "id": "sefu-caravan-master/unfurl-map",
+      "frames": 28,
+      "distinctFrames": 28,
+      "width": 512,
+      "height": 512,
+      "transparent": true,
+      "bounds": {
+        "minX": 96,
+        "minY": 81,
+        "maxX": 382,
+        "maxY": 430
+      },
+      "atlasMatchesFrames": true,
+      "meanAdjacentDelta": 0.6438,
+      "loopWrapDelta": 5.3379
+    },
+    {
+      "id": "nara-navigator/walk",
+      "frames": 32,
+      "distinctFrames": 17,
+      "width": 512,
+      "height": 512,
+      "transparent": true,
+      "bounds": {
+        "minX": 171,
+        "minY": 61,
+        "maxX": 369,
+        "maxY": 429
+      },
+      "atlasMatchesFrames": true,
+      "meanAdjacentDelta": 1.2053,
+      "loopWrapDelta": 1.5819
+    },
+    {
+      "id": "nara-navigator/navigate",
+      "frames": 28,
+      "distinctFrames": 27,
+      "width": 512,
+      "height": 512,
+      "transparent": true,
+      "bounds": {
+        "minX": 157,
+        "minY": 59,
+        "maxX": 372,
+        "maxY": 429
+      },
+      "atlasMatchesFrames": true,
+      "meanAdjacentDelta": 1.1013,
+      "loopWrapDelta": 0
+    },
+    {
+      "id": "nara-navigator/fan-map",
+      "frames": 28,
+      "distinctFrames": 28,
+      "width": 512,
+      "height": 512,
+      "transparent": true,
+      "bounds": {
+        "minX": 186,
+        "minY": 64,
+        "maxX": 400,
+        "maxY": 429
+      },
+      "atlasMatchesFrames": true,
+      "meanAdjacentDelta": 0.6084,
+      "loopWrapDelta": 5.9236
+    },
+    {
+      "id": "dune-porter/walk",
+      "frames": 32,
+      "distinctFrames": 32,
+      "width": 512,
+      "height": 512,
+      "transparent": true,
+      "bounds": {
+        "minX": 64,
+        "minY": 83,
+        "maxX": 436,
+        "maxY": 425
+      },
+      "atlasMatchesFrames": true,
+      "meanAdjacentDelta": 1.9604,
+      "loopWrapDelta": 2.494
+    },
+    {
+      "id": "dune-porter/bell-idle",
+      "frames": 24,
+      "distinctFrames": 24,
+      "width": 512,
+      "height": 512,
+      "transparent": true,
+      "bounds": {
+        "minX": 64,
+        "minY": 84,
+        "maxX": 436,
+        "maxY": 424
+      },
+      "atlasMatchesFrames": true,
+      "meanAdjacentDelta": 0.3891,
+      "loopWrapDelta": 0.5932
+    },
+    {
+      "id": "dune-porter/unload",
+      "frames": 28,
+      "distinctFrames": 28,
+      "width": 512,
+      "height": 512,
+      "transparent": true,
+      "bounds": {
+        "minX": 64,
+        "minY": 85,
+        "maxX": 436,
+        "maxY": 424
+      },
+      "atlasMatchesFrames": true,
+      "meanAdjacentDelta": 0.4903,
+      "loopWrapDelta": 1.0861
+    },
+    {
+      "id": "spice-balance/weigh",
+      "frames": 32,
+      "distinctFrames": 17,
+      "width": 512,
+      "height": 512,
+      "transparent": true,
+      "bounds": {
+        "minX": 76,
+        "minY": 129,
+        "maxX": 435,
+        "maxY": 419
+      },
+      "atlasMatchesFrames": true,
+      "meanAdjacentDelta": 1.6328,
+      "loopWrapDelta": 2.4379
+    },
+    {
+      "id": "spice-chest/open",
+      "frames": 28,
+      "distinctFrames": 28,
+      "width": 512,
+      "height": 512,
+      "transparent": true,
+      "bounds": {
+        "minX": 122,
+        "minY": 74,
+        "maxX": 387,
+        "maxY": 429
+      },
+      "atlasMatchesFrames": true,
+      "meanAdjacentDelta": 2.2424,
+      "loopWrapDelta": 14.5234
+    },
+    {
+      "id": "silk-loom/weave",
+      "frames": 32,
+      "distinctFrames": 17,
+      "width": 512,
+      "height": 512,
+      "transparent": true,
+      "bounds": {
+        "minX": 102,
+        "minY": 111,
+        "maxX": 407,
+        "maxY": 424
+      },
+      "atlasMatchesFrames": true,
+      "meanAdjacentDelta": 0.437,
+      "loopWrapDelta": 0.691
+    },
+    {
+      "id": "caravan-arch/open",
+      "frames": 32,
+      "distinctFrames": 32,
+      "width": 512,
+      "height": 512,
+      "transparent": true,
+      "bounds": {
+        "minX": 97,
+        "minY": 73,
+        "maxX": 414,
+        "maxY": 419
+      },
+      "atlasMatchesFrames": true,
+      "meanAdjacentDelta": 1.0865,
+      "loopWrapDelta": 22.0494
+    },
+    {
+      "id": "trade-lantern/sway",
+      "frames": 24,
+      "distinctFrames": 24,
+      "width": 512,
+      "height": 512,
+      "transparent": true,
+      "bounds": {
+        "minX": 179,
+        "minY": 62,
+        "maxX": 331,
+        "maxY": 423
+      },
+      "atlasMatchesFrames": true,
+      "meanAdjacentDelta": 2.1051,
+      "loopWrapDelta": 3.0957
+    },
+    {
+      "id": "spice-mill/grind",
+      "frames": 32,
+      "distinctFrames": 32,
+      "width": 512,
+      "height": 512,
+      "transparent": true,
+      "bounds": {
+        "minX": 134,
+        "minY": 148,
+        "maxX": 381,
+        "maxY": 410
+      },
+      "atlasMatchesFrames": true,
+      "meanAdjacentDelta": 0.5758,
+      "loopWrapDelta": 0.5757
+    },
+    {
+      "id": "silk-ribbon/flow",
+      "frames": 32,
+      "distinctFrames": 17,
+      "width": 512,
+      "height": 512,
+      "transparent": true,
+      "bounds": {
+        "minX": 82,
+        "minY": 202,
+        "maxX": 431,
+        "maxY": 314
+      },
+      "atlasMatchesFrames": true,
+      "meanAdjacentDelta": 0.4837,
+      "loopWrapDelta": 0.7622
+    },
+    {
+      "id": "trade-reward/reward",
+      "frames": 24,
+      "distinctFrames": 24,
+      "width": 512,
+      "height": 512,
+      "transparent": true,
+      "bounds": {
+        "minX": 86,
+        "minY": 175,
+        "maxX": 427,
+        "maxY": 333
+      },
+      "atlasMatchesFrames": true,
+      "meanAdjacentDelta": 1.3385,
+      "loopWrapDelta": 3.7957
+    }
+  ],
+  "apng": "APNG frame count, timing, looping and RGBA pixels verified"
+}

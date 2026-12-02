@@ -1,0 +1,754 @@
+fileFormatVersion: 2
+guid: 7d87fa0066bf8c647bc5f4d1206c91bb
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -5200323447929900494
+    second: dune-porter-bell-idle_0
+  - first:
+      213: -7595393374126558
+    second: dune-porter-bell-idle_1
+  - first:
+      213: 5110464128699906814
+    second: dune-porter-bell-idle_2
+  - first:
+      213: -3560928340216283758
+    second: dune-porter-bell-idle_3
+  - first:
+      213: -360900125223194418
+    second: dune-porter-bell-idle_4
+  - first:
+      213: 3760539359018293811
+    second: dune-porter-bell-idle_5
+  - first:
+      213: 8637140438500550017
+    second: dune-porter-bell-idle_6
+  - first:
+      213: 6129418488199764376
+    second: dune-porter-bell-idle_7
+  - first:
+      213: 7565573146901632889
+    second: dune-porter-bell-idle_8
+  - first:
+      213: -7332081030148428254
+    second: dune-porter-bell-idle_9
+  - first:
+      213: -3347121137166800913
+    second: dune-porter-bell-idle_10
+  - first:
+      213: 7346719021433239619
+    second: dune-porter-bell-idle_11
+  - first:
+      213: -2023944225019511193
+    second: dune-porter-bell-idle_12
+  - first:
+      213: 3978478738629538071
+    second: dune-porter-bell-idle_13
+  - first:
+      213: -5779999535667867032
+    second: dune-porter-bell-idle_14
+  - first:
+      213: -1711701673811735149
+    second: dune-porter-bell-idle_15
+  - first:
+      213: -4218789180779439834
+    second: dune-porter-bell-idle_16
+  - first:
+      213: 2789725835638062259
+    second: dune-porter-bell-idle_17
+  - first:
+      213: 8513521041879539084
+    second: dune-porter-bell-idle_18
+  - first:
+      213: 3527343095697680127
+    second: dune-porter-bell-idle_19
+  - first:
+      213: -7931554160723755345
+    second: dune-porter-bell-idle_20
+  - first:
+      213: 1042184518667700496
+    second: dune-porter-bell-idle_21
+  - first:
+      213: 7283594155996096068
+    second: dune-porter-bell-idle_22
+  - first:
+      213: -4174811660001137909
+    second: dune-porter-bell-idle_23
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 1
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: dune-porter-bell-idle_0
+      rect:
+        serializedVersion: 2
+        x: 72
+        y: 2134
+        width: 366
+        height: 342
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 232f009606db4d7b0800000000000000
+      internalID: -5200323447929900494
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dune-porter-bell-idle_1
+      rect:
+        serializedVersion: 2
+        x: 580
+        y: 2134
+        width: 370
+        height: 341
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 22e710ca70405eff0800000000000000
+      internalID: -7595393374126558
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dune-porter-bell-idle_2
+      rect:
+        serializedVersion: 2
+        x: 1090
+        y: 2134
+        width: 372
+        height: 341
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: efab8847c040ce640800000000000000
+      internalID: 5110464128699906814
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dune-porter-bell-idle_3
+      rect:
+        serializedVersion: 2
+        x: 1600
+        y: 2134
+        width: 374
+        height: 341
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 29d79ca8a8a059ec0800000000000000
+      internalID: -3560928340216283758
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dune-porter-bell-idle_4
+      rect:
+        serializedVersion: 2
+        x: 2111
+        y: 2134
+        width: 375
+        height: 341
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ec07dac8f33ddfaf0800000000000000
+      internalID: -360900125223194418
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dune-porter-bell-idle_5
+      rect:
+        serializedVersion: 2
+        x: 63
+        y: 1622
+        width: 375
+        height: 340
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 33a19227f9e103430800000000000000
+      internalID: 3760539359018293811
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dune-porter-bell-idle_6
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 1622
+        width: 374
+        height: 340
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 185acff97794dd770800000000000000
+      internalID: 8637140438500550017
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dune-porter-bell-idle_7
+      rect:
+        serializedVersion: 2
+        x: 1090
+        y: 1622
+        width: 372
+        height: 340
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 899dbd4d3a1101550800000000000000
+      internalID: 6129418488199764376
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dune-porter-bell-idle_8
+      rect:
+        serializedVersion: 2
+        x: 1604
+        y: 1622
+        width: 370
+        height: 340
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9775e4761b05ef860800000000000000
+      internalID: 7565573146901632889
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dune-porter-bell-idle_9
+      rect:
+        serializedVersion: 2
+        x: 2120
+        y: 1622
+        width: 366
+        height: 341
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 22e6f9d66273f3a90800000000000000
+      internalID: -7332081030148428254
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dune-porter-bell-idle_10
+      rect:
+        serializedVersion: 2
+        x: 76
+        y: 1110
+        width: 362
+        height: 341
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fe7a8fe3f03ac81d0800000000000000
+      internalID: -3347121137166800913
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dune-porter-bell-idle_11
+      rect:
+        serializedVersion: 2
+        x: 592
+        y: 1110
+        width: 358
+        height: 341
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3483221860ac4f560800000000000000
+      internalID: 7346719021433239619
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dune-porter-bell-idle_12
+      rect:
+        serializedVersion: 2
+        x: 1108
+        y: 1110
+        width: 354
+        height: 341
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 76e328e537189e3e0800000000000000
+      internalID: -2023944225019511193
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dune-porter-bell-idle_13
+      rect:
+        serializedVersion: 2
+        x: 1624
+        y: 1110
+        width: 350
+        height: 342
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 711357a7555663730800000000000000
+      internalID: 3978478738629538071
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dune-porter-bell-idle_14
+      rect:
+        serializedVersion: 2
+        x: 2139
+        y: 1110
+        width: 346
+        height: 342
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 862189acb0159cfa0800000000000000
+      internalID: -5779999535667867032
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dune-porter-bell-idle_15
+      rect:
+        serializedVersion: 2
+        x: 93
+        y: 598
+        width: 344
+        height: 342
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 39d820b8560de38e0800000000000000
+      internalID: -1711701673811735149
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dune-porter-bell-idle_16
+      rect:
+        serializedVersion: 2
+        x: 606
+        y: 598
+        width: 343
+        height: 343
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 62951699799d375c0800000000000000
+      internalID: -4218789180779439834
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dune-porter-bell-idle_17
+      rect:
+        serializedVersion: 2
+        x: 1118
+        y: 598
+        width: 343
+        height: 343
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3bcbfededd817b620800000000000000
+      internalID: 2789725835638062259
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dune-porter-bell-idle_18
+      rect:
+        serializedVersion: 2
+        x: 1629
+        y: 598
+        width: 344
+        height: 343
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c8d1b01f74a162670800000000000000
+      internalID: 8513521041879539084
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dune-porter-bell-idle_19
+      rect:
+        serializedVersion: 2
+        x: 2139
+        y: 598
+        width: 346
+        height: 343
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ff6acfb5bd3a3f030800000000000000
+      internalID: 3527343095697680127
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dune-porter-bell-idle_20
+      rect:
+        serializedVersion: 2
+        x: 87
+        y: 86
+        width: 351
+        height: 343
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: faef94593857de190800000000000000
+      internalID: -7931554160723755345
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dune-porter-bell-idle_21
+      rect:
+        serializedVersion: 2
+        x: 596
+        y: 86
+        width: 354
+        height: 342
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 01989994c45967e00800000000000000
+      internalID: 1042184518667700496
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dune-porter-bell-idle_22
+      rect:
+        serializedVersion: 2
+        x: 1103
+        y: 86
+        width: 359
+        height: 342
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 44622447b46841560800000000000000
+      internalID: 7283594155996096068
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dune-porter-bell-idle_23
+      rect:
+        serializedVersion: 2
+        x: 1611
+        y: 86
+        width: 363
+        height: 342
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b0b29711ae61016c0800000000000000
+      internalID: -4174811660001137909
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      dune-porter-bell-idle_0: -5200323447929900494
+      dune-porter-bell-idle_1: -7595393374126558
+      dune-porter-bell-idle_10: -3347121137166800913
+      dune-porter-bell-idle_11: 7346719021433239619
+      dune-porter-bell-idle_12: -2023944225019511193
+      dune-porter-bell-idle_13: 3978478738629538071
+      dune-porter-bell-idle_14: -5779999535667867032
+      dune-porter-bell-idle_15: -1711701673811735149
+      dune-porter-bell-idle_16: -4218789180779439834
+      dune-porter-bell-idle_17: 2789725835638062259
+      dune-porter-bell-idle_18: 8513521041879539084
+      dune-porter-bell-idle_19: 3527343095697680127
+      dune-porter-bell-idle_2: 5110464128699906814
+      dune-porter-bell-idle_20: -7931554160723755345
+      dune-porter-bell-idle_21: 1042184518667700496
+      dune-porter-bell-idle_22: 7283594155996096068
+      dune-porter-bell-idle_23: -4174811660001137909
+      dune-porter-bell-idle_3: -3560928340216283758
+      dune-porter-bell-idle_4: -360900125223194418
+      dune-porter-bell-idle_5: 3760539359018293811
+      dune-porter-bell-idle_6: 8637140438500550017
+      dune-porter-bell-idle_7: 6129418488199764376
+      dune-porter-bell-idle_8: 7565573146901632889
+      dune-porter-bell-idle_9: -7332081030148428254
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

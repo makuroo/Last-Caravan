@@ -1,0 +1,7 @@
+{
+  "batch": "batch-03",
+  "localOnly": true,
+  "published": false,
+  "status": "ready-for-local-review",
+  "instruction": "Do not upload or publish until the user explicitly requests it."
+}

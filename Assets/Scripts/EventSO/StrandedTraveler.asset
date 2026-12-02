@@ -1,0 +1,43 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9d4cec737ebbbcc48994355ceba0c89b, type: 3}
+  m_Name: StrandedTraveler
+  m_EditorClassIdentifier: 
+  eventName: Stranded Traveler
+  eventDescription: A lone merchant waves from beside a collapsed cart, begging for
+    water and food.
+  eventChoices:
+  - ChoiceText: Share caravan rations
+    Effects:
+    - rid: 5635440225297629491
+    - rid: 5635440225297629492
+  - ChoiceText: Keep moving without stopping
+    Effects:
+    - rid: 5635440225297629493
+  references:
+    version: 2
+    RefIds:
+    - rid: 5635440225297629491
+      type: {class: ResourceEffect, ns: , asm: Assembly-CSharp}
+      data:
+        _resourceType: 0
+        _amount: -15
+    - rid: 5635440225297629492
+      type: {class: ResourceEffect, ns: , asm: Assembly-CSharp}
+      data:
+        _resourceType: 1
+        _amount: 20
+    - rid: 5635440225297629493
+      type: {class: ResourceEffect, ns: , asm: Assembly-CSharp}
+      data:
+        _resourceType: 1
+        _amount: -10

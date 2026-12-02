@@ -1,0 +1,962 @@
+fileFormatVersion: 2
+guid: 73769092f703a214e877f740c11cb7de
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -388373646504185660
+    second: sefu-caravan-master-walk_0
+  - first:
+      213: -1110780273499994704
+    second: sefu-caravan-master-walk_1
+  - first:
+      213: -7170955534747422926
+    second: sefu-caravan-master-walk_2
+  - first:
+      213: 6522998431442766283
+    second: sefu-caravan-master-walk_3
+  - first:
+      213: -8011723580338805856
+    second: sefu-caravan-master-walk_4
+  - first:
+      213: 6496045729959678856
+    second: sefu-caravan-master-walk_5
+  - first:
+      213: 1249101088532495746
+    second: sefu-caravan-master-walk_6
+  - first:
+      213: -5428285783600058003
+    second: sefu-caravan-master-walk_7
+  - first:
+      213: 5742622788902180946
+    second: sefu-caravan-master-walk_8
+  - first:
+      213: 8039196922870996164
+    second: sefu-caravan-master-walk_9
+  - first:
+      213: -4589768843150240697
+    second: sefu-caravan-master-walk_10
+  - first:
+      213: -5106793484441216462
+    second: sefu-caravan-master-walk_11
+  - first:
+      213: -814958650758259477
+    second: sefu-caravan-master-walk_12
+  - first:
+      213: 6856628018093245245
+    second: sefu-caravan-master-walk_13
+  - first:
+      213: -2240913061598962261
+    second: sefu-caravan-master-walk_14
+  - first:
+      213: -3709930702592568806
+    second: sefu-caravan-master-walk_15
+  - first:
+      213: 8686454219061178031
+    second: sefu-caravan-master-walk_16
+  - first:
+      213: -5179475092472501199
+    second: sefu-caravan-master-walk_17
+  - first:
+      213: -2075199956699998149
+    second: sefu-caravan-master-walk_18
+  - first:
+      213: -7330266795917170308
+    second: sefu-caravan-master-walk_19
+  - first:
+      213: 7517621557743397532
+    second: sefu-caravan-master-walk_20
+  - first:
+      213: 9117596235383396013
+    second: sefu-caravan-master-walk_21
+  - first:
+      213: -6851038277168417969
+    second: sefu-caravan-master-walk_22
+  - first:
+      213: 1902411605255288145
+    second: sefu-caravan-master-walk_23
+  - first:
+      213: 2190598284707709394
+    second: sefu-caravan-master-walk_24
+  - first:
+      213: 8702222349598900622
+    second: sefu-caravan-master-walk_25
+  - first:
+      213: 2057655051092428791
+    second: sefu-caravan-master-walk_26
+  - first:
+      213: -562904604288772846
+    second: sefu-caravan-master-walk_27
+  - first:
+      213: 5526602217519790852
+    second: sefu-caravan-master-walk_28
+  - first:
+      213: 4144068366873653413
+    second: sefu-caravan-master-walk_29
+  - first:
+      213: 813031105975592927
+    second: sefu-caravan-master-walk_30
+  - first:
+      213: 1828821437693635810
+    second: sefu-caravan-master-walk_31
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 1
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: sefu-caravan-master-walk_0
+      rect:
+        serializedVersion: 2
+        x: 97
+        y: 2642
+        width: 249
+        height: 347
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4c0bef7e9383c9af0800000000000000
+      internalID: -388373646504185660
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sefu-caravan-master-walk_1
+      rect:
+        serializedVersion: 2
+        x: 610
+        y: 2640
+        width: 248
+        height: 349
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0b58586f937b590f0800000000000000
+      internalID: -1110780273499994704
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sefu-caravan-master-walk_2
+      rect:
+        serializedVersion: 2
+        x: 1124
+        y: 2639
+        width: 245
+        height: 350
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 23f224b3fe5ab7c90800000000000000
+      internalID: -7170955534747422926
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sefu-caravan-master-walk_3
+      rect:
+        serializedVersion: 2
+        x: 1637
+        y: 2639
+        width: 244
+        height: 351
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bc983985388568a50800000000000000
+      internalID: 6522998431442766283
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sefu-caravan-master-walk_4
+      rect:
+        serializedVersion: 2
+        x: 2150
+        y: 2639
+        width: 243
+        height: 351
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0a3e8430ad3a0d090800000000000000
+      internalID: -8011723580338805856
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sefu-caravan-master-walk_5
+      rect:
+        serializedVersion: 2
+        x: 2664
+        y: 2639
+        width: 240
+        height: 352
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 88390f28c27962a50800000000000000
+      internalID: 6496045729959678856
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sefu-caravan-master-walk_6
+      rect:
+        serializedVersion: 2
+        x: 104
+        y: 2127
+        width: 240
+        height: 353
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 28d788e62d2b55110800000000000000
+      internalID: 1249101088532495746
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sefu-caravan-master-walk_7
+      rect:
+        serializedVersion: 2
+        x: 617
+        y: 2128
+        width: 241
+        height: 352
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d61373117dadaa4b0800000000000000
+      internalID: -5428285783600058003
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sefu-caravan-master-walk_8
+      rect:
+        serializedVersion: 2
+        x: 1129
+        y: 2128
+        width: 241
+        height: 352
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 258d3933005e1bf40800000000000000
+      internalID: 5742622788902180946
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sefu-caravan-master-walk_9
+      rect:
+        serializedVersion: 2
+        x: 1641
+        y: 2128
+        width: 241
+        height: 352
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4cc93230207f09f60800000000000000
+      internalID: 8039196922870996164
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sefu-caravan-master-walk_10
+      rect:
+        serializedVersion: 2
+        x: 2152
+        y: 2127
+        width: 242
+        height: 353
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 744dfd60e8ddd40c0800000000000000
+      internalID: -4589768843150240697
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sefu-caravan-master-walk_11
+      rect:
+        serializedVersion: 2
+        x: 2664
+        y: 2127
+        width: 242
+        height: 352
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 23a1a9202660129b0800000000000000
+      internalID: -5106793484441216462
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sefu-caravan-master-walk_12
+      rect:
+        serializedVersion: 2
+        x: 102
+        y: 1615
+        width: 245
+        height: 351
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bec1ceacc6fa0b4f0800000000000000
+      internalID: -814958650758259477
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sefu-caravan-master-walk_13
+      rect:
+        serializedVersion: 2
+        x: 613
+        y: 1615
+        width: 246
+        height: 351
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d33407fbad2a72f50800000000000000
+      internalID: 6856628018093245245
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sefu-caravan-master-walk_14
+      rect:
+        serializedVersion: 2
+        x: 1124
+        y: 1615
+        width: 248
+        height: 350
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bad5cde717da6e0e0800000000000000
+      internalID: -2240913061598962261
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sefu-caravan-master-walk_15
+      rect:
+        serializedVersion: 2
+        x: 1634
+        y: 1616
+        width: 250
+        height: 349
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a1297aa9eada38cc0800000000000000
+      internalID: -3709930702592568806
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sefu-caravan-master-walk_16
+      rect:
+        serializedVersion: 2
+        x: 2145
+        y: 1618
+        width: 252
+        height: 347
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: faea5d4e61c7c8870800000000000000
+      internalID: 8686454219061178031
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sefu-caravan-master-walk_17
+      rect:
+        serializedVersion: 2
+        x: 2656
+        y: 1616
+        width: 253
+        height: 349
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 13c613e68dece18b0800000000000000
+      internalID: -5179475092472501199
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sefu-caravan-master-walk_18
+      rect:
+        serializedVersion: 2
+        x: 95
+        y: 1103
+        width: 254
+        height: 350
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b389dfe52a86333e0800000000000000
+      internalID: -2075199956699998149
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sefu-caravan-master-walk_19
+      rect:
+        serializedVersion: 2
+        x: 606
+        y: 1103
+        width: 255
+        height: 351
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c792480cf29a54a90800000000000000
+      internalID: -7330266795917170308
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sefu-caravan-master-walk_20
+      rect:
+        serializedVersion: 2
+        x: 1117
+        y: 1103
+        width: 257
+        height: 352
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c9a2d190af4f35860800000000000000
+      internalID: 7517621557743397532
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sefu-caravan-master-walk_21
+      rect:
+        serializedVersion: 2
+        x: 1629
+        y: 1103
+        width: 257
+        height: 353
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: da6577f0875388e70800000000000000
+      internalID: 9117596235383396013
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sefu-caravan-master-walk_22
+      rect:
+        serializedVersion: 2
+        x: 2140
+        y: 1103
+        width: 258
+        height: 353
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f43b5ca3cf83ce0a0800000000000000
+      internalID: -6851038277168417969
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sefu-caravan-master-walk_23
+      rect:
+        serializedVersion: 2
+        x: 2652
+        y: 1104
+        width: 258
+        height: 353
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 15572db8649b66a10800000000000000
+      internalID: 1902411605255288145
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sefu-caravan-master-walk_24
+      rect:
+        serializedVersion: 2
+        x: 92
+        y: 592
+        width: 258
+        height: 353
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2d1459d9881966e10800000000000000
+      internalID: 2190598284707709394
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sefu-caravan-master-walk_25
+      rect:
+        serializedVersion: 2
+        x: 604
+        y: 592
+        width: 257
+        height: 353
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e81ce40ee1184c870800000000000000
+      internalID: 8702222349598900622
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sefu-caravan-master-walk_26
+      rect:
+        serializedVersion: 2
+        x: 1116
+        y: 591
+        width: 257
+        height: 353
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7f707a6fd524e8c10800000000000000
+      internalID: 2057655051092428791
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sefu-caravan-master-walk_27
+      rect:
+        serializedVersion: 2
+        x: 1629
+        y: 591
+        width: 256
+        height: 353
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2159feaae392038f0800000000000000
+      internalID: -562904604288772846
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sefu-caravan-master-walk_28
+      rect:
+        serializedVersion: 2
+        x: 2141
+        y: 591
+        width: 255
+        height: 352
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 40b37268f6f62bc40800000000000000
+      internalID: 5526602217519790852
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sefu-caravan-master-walk_29
+      rect:
+        serializedVersion: 2
+        x: 2654
+        y: 591
+        width: 254
+        height: 351
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5a0ff643930b28930800000000000000
+      internalID: 4144068366873653413
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sefu-caravan-master-walk_30
+      rect:
+        serializedVersion: 2
+        x: 95
+        y: 79
+        width: 252
+        height: 350
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fd7a407bb77784b00800000000000000
+      internalID: 813031105975592927
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sefu-caravan-master-walk_31
+      rect:
+        serializedVersion: 2
+        x: 608
+        y: 80
+        width: 251
+        height: 349
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2ec29577867416910800000000000000
+      internalID: 1828821437693635810
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      sefu-caravan-master-walk_0: -388373646504185660
+      sefu-caravan-master-walk_1: -1110780273499994704
+      sefu-caravan-master-walk_10: -4589768843150240697
+      sefu-caravan-master-walk_11: -5106793484441216462
+      sefu-caravan-master-walk_12: -814958650758259477
+      sefu-caravan-master-walk_13: 6856628018093245245
+      sefu-caravan-master-walk_14: -2240913061598962261
+      sefu-caravan-master-walk_15: -3709930702592568806
+      sefu-caravan-master-walk_16: 8686454219061178031
+      sefu-caravan-master-walk_17: -5179475092472501199
+      sefu-caravan-master-walk_18: -2075199956699998149
+      sefu-caravan-master-walk_19: -7330266795917170308
+      sefu-caravan-master-walk_2: -7170955534747422926
+      sefu-caravan-master-walk_20: 7517621557743397532
+      sefu-caravan-master-walk_21: 9117596235383396013
+      sefu-caravan-master-walk_22: -6851038277168417969
+      sefu-caravan-master-walk_23: 1902411605255288145
+      sefu-caravan-master-walk_24: 2190598284707709394
+      sefu-caravan-master-walk_25: 8702222349598900622
+      sefu-caravan-master-walk_26: 2057655051092428791
+      sefu-caravan-master-walk_27: -562904604288772846
+      sefu-caravan-master-walk_28: 5526602217519790852
+      sefu-caravan-master-walk_29: 4144068366873653413
+      sefu-caravan-master-walk_3: 6522998431442766283
+      sefu-caravan-master-walk_30: 813031105975592927
+      sefu-caravan-master-walk_31: 1828821437693635810
+      sefu-caravan-master-walk_4: -8011723580338805856
+      sefu-caravan-master-walk_5: 6496045729959678856
+      sefu-caravan-master-walk_6: 1249101088532495746
+      sefu-caravan-master-walk_7: -5428285783600058003
+      sefu-caravan-master-walk_8: 5742622788902180946
+      sefu-caravan-master-walk_9: 8039196922870996164
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -1,0 +1,962 @@
+fileFormatVersion: 2
+guid: 9313fad9832dda84f9bfaf16c13cfd10
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -5313239139322878542
+    second: nara-navigator-walk_0
+  - first:
+      213: -2906221384235855246
+    second: nara-navigator-walk_1
+  - first:
+      213: -3168885447116317268
+    second: nara-navigator-walk_2
+  - first:
+      213: -1871276901395009671
+    second: nara-navigator-walk_3
+  - first:
+      213: 1948480971958311947
+    second: nara-navigator-walk_4
+  - first:
+      213: 7534057437762157512
+    second: nara-navigator-walk_5
+  - first:
+      213: 6861112407438470695
+    second: nara-navigator-walk_6
+  - first:
+      213: 2359371810602103352
+    second: nara-navigator-walk_7
+  - first:
+      213: 3603425368994261225
+    second: nara-navigator-walk_8
+  - first:
+      213: -2586898785258364171
+    second: nara-navigator-walk_9
+  - first:
+      213: -5938524958028533622
+    second: nara-navigator-walk_10
+  - first:
+      213: 6359864288257950732
+    second: nara-navigator-walk_11
+  - first:
+      213: -847812147408349992
+    second: nara-navigator-walk_12
+  - first:
+      213: 6118480623918647035
+    second: nara-navigator-walk_13
+  - first:
+      213: -3654312472920977150
+    second: nara-navigator-walk_14
+  - first:
+      213: 1565910086470179991
+    second: nara-navigator-walk_15
+  - first:
+      213: 7399821865193959059
+    second: nara-navigator-walk_16
+  - first:
+      213: -5874388803601252968
+    second: nara-navigator-walk_17
+  - first:
+      213: -3725714243996595859
+    second: nara-navigator-walk_18
+  - first:
+      213: 160628698047808331
+    second: nara-navigator-walk_19
+  - first:
+      213: 3306713267889047803
+    second: nara-navigator-walk_20
+  - first:
+      213: 4808436153008050646
+    second: nara-navigator-walk_21
+  - first:
+      213: 4451041670072228008
+    second: nara-navigator-walk_22
+  - first:
+      213: 4646753611915254676
+    second: nara-navigator-walk_23
+  - first:
+      213: -9025604926713908451
+    second: nara-navigator-walk_24
+  - first:
+      213: 4758755731614600103
+    second: nara-navigator-walk_25
+  - first:
+      213: -5307425606872381887
+    second: nara-navigator-walk_26
+  - first:
+      213: 1157377826562093811
+    second: nara-navigator-walk_27
+  - first:
+      213: 9156106505264943929
+    second: nara-navigator-walk_28
+  - first:
+      213: 3515545731525308306
+    second: nara-navigator-walk_29
+  - first:
+      213: 2038547788760306464
+    second: nara-navigator-walk_30
+  - first:
+      213: -1990244896649140137
+    second: nara-navigator-walk_31
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 1
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: nara-navigator-walk_0
+      rect:
+        serializedVersion: 2
+        x: 185
+        y: 2641
+        width: 184
+        height: 365
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2b525fd47259346b0800000000000000
+      internalID: -5313239139322878542
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nara-navigator-walk_1
+      rect:
+        serializedVersion: 2
+        x: 694
+        y: 2641
+        width: 187
+        height: 365
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2725af18c070ba7d0800000000000000
+      internalID: -2906221384235855246
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nara-navigator-walk_2
+      rect:
+        serializedVersion: 2
+        x: 1203
+        y: 2641
+        width: 190
+        height: 366
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cad1abea97bd504d0800000000000000
+      internalID: -3168885447116317268
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nara-navigator-walk_3
+      rect:
+        serializedVersion: 2
+        x: 1712
+        y: 2641
+        width: 192
+        height: 367
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 97fe4f79293e706e0800000000000000
+      internalID: -1871276901395009671
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nara-navigator-walk_4
+      rect:
+        serializedVersion: 2
+        x: 2222
+        y: 2642
+        width: 194
+        height: 367
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b0cde29de156a0b10800000000000000
+      internalID: 1948480971958311947
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nara-navigator-walk_5
+      rect:
+        serializedVersion: 2
+        x: 2732
+        y: 2643
+        width: 195
+        height: 367
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8cbf33f82595e8860800000000000000
+      internalID: 7534057437762157512
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nara-navigator-walk_6
+      rect:
+        serializedVersion: 2
+        x: 171
+        y: 2131
+        width: 196
+        height: 368
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 72e25610261973f50800000000000000
+      internalID: 6861112407438470695
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nara-navigator-walk_7
+      rect:
+        serializedVersion: 2
+        x: 682
+        y: 2132
+        width: 197
+        height: 367
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8323208492c2eb020800000000000000
+      internalID: 2359371810602103352
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nara-navigator-walk_8
+      rect:
+        serializedVersion: 2
+        x: 1194
+        y: 2132
+        width: 197
+        height: 368
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9e8a8850840f10230800000000000000
+      internalID: 3603425368994261225
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nara-navigator-walk_9
+      rect:
+        serializedVersion: 2
+        x: 1706
+        y: 2132
+        width: 197
+        height: 367
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5f229c2c24d791cd0800000000000000
+      internalID: -2586898785258364171
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nara-navigator-walk_10
+      rect:
+        serializedVersion: 2
+        x: 2219
+        y: 2131
+        width: 196
+        height: 368
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a80faeaa30f169da0800000000000000
+      internalID: -5938524958028533622
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nara-navigator-walk_11
+      rect:
+        serializedVersion: 2
+        x: 2732
+        y: 2131
+        width: 195
+        height: 367
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c04ce49cfd6c24850800000000000000
+      internalID: 6359864288257950732
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nara-navigator-walk_12
+      rect:
+        serializedVersion: 2
+        x: 174
+        y: 1618
+        width: 194
+        height: 367
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8d4d6750857fb34f0800000000000000
+      internalID: -847812147408349992
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nara-navigator-walk_13
+      rect:
+        serializedVersion: 2
+        x: 688
+        y: 1617
+        width: 192
+        height: 367
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bf608c9d5b539e450800000000000000
+      internalID: 6118480623918647035
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nara-navigator-walk_14
+      rect:
+        serializedVersion: 2
+        x: 1203
+        y: 1617
+        width: 190
+        height: 366
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2011441da26494dc0800000000000000
+      internalID: -3654312472920977150
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nara-navigator-walk_15
+      rect:
+        serializedVersion: 2
+        x: 1718
+        y: 1617
+        width: 187
+        height: 365
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 79c91465dea3bb510800000000000000
+      internalID: 1565910086470179991
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nara-navigator-walk_16
+      rect:
+        serializedVersion: 2
+        x: 2233
+        y: 1617
+        width: 184
+        height: 365
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 39eed0cc7c271b660800000000000000
+      internalID: 7399821865193959059
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nara-navigator-walk_17
+      rect:
+        serializedVersion: 2
+        x: 2748
+        y: 1617
+        width: 182
+        height: 365
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 89db0d8c18af97ea0800000000000000
+      internalID: -5874388803601252968
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nara-navigator-walk_18
+      rect:
+        serializedVersion: 2
+        x: 191
+        y: 1105
+        width: 179
+        height: 365
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d6948ff72aa9b4cc0800000000000000
+      internalID: -3725714243996595859
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nara-navigator-walk_19
+      rect:
+        serializedVersion: 2
+        x: 705
+        y: 1105
+        width: 178
+        height: 365
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b438fd723faaa3200800000000000000
+      internalID: 160628698047808331
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nara-navigator-walk_20
+      rect:
+        serializedVersion: 2
+        x: 1217
+        y: 1106
+        width: 178
+        height: 364
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bf8099a823ec3ed20800000000000000
+      internalID: 3306713267889047803
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nara-navigator-walk_21
+      rect:
+        serializedVersion: 2
+        x: 1729
+        y: 1107
+        width: 178
+        height: 364
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6d1d039743ffab240800000000000000
+      internalID: 4808436153008050646
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nara-navigator-walk_22
+      rect:
+        serializedVersion: 2
+        x: 2241
+        y: 1107
+        width: 179
+        height: 364
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8a8dd19f0d645cd30800000000000000
+      internalID: 4451041670072228008
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nara-navigator-walk_23
+      rect:
+        serializedVersion: 2
+        x: 2753
+        y: 1108
+        width: 179
+        height: 364
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 49bd8fc5ac59c7040800000000000000
+      internalID: 4646753611915254676
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nara-navigator-walk_24
+      rect:
+        serializedVersion: 2
+        x: 193
+        y: 596
+        width: 179
+        height: 364
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d13b33c832c9eb280800000000000000
+      internalID: -9025604926713908451
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nara-navigator-walk_25
+      rect:
+        serializedVersion: 2
+        x: 705
+        y: 596
+        width: 179
+        height: 364
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7ab0ebbff1f7a0240800000000000000
+      internalID: 4758755731614600103
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nara-navigator-walk_26
+      rect:
+        serializedVersion: 2
+        x: 1217
+        y: 595
+        width: 179
+        height: 364
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1464f8ec78c3856b0800000000000000
+      internalID: -5307425606872381887
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nara-navigator-walk_27
+      rect:
+        serializedVersion: 2
+        x: 1729
+        y: 595
+        width: 178
+        height: 364
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3f2b52f4005df0010800000000000000
+      internalID: 1157377826562093811
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nara-navigator-walk_28
+      rect:
+        serializedVersion: 2
+        x: 2241
+        y: 594
+        width: 178
+        height: 364
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 933d5fbfa56011f70800000000000000
+      internalID: 9156106505264943929
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nara-navigator-walk_29
+      rect:
+        serializedVersion: 2
+        x: 2753
+        y: 593
+        width: 178
+        height: 365
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 29fe437773ab9c030800000000000000
+      internalID: 3515545731525308306
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nara-navigator-walk_30
+      rect:
+        serializedVersion: 2
+        x: 191
+        y: 81
+        width: 179
+        height: 365
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 02357b6c9606a4c10800000000000000
+      internalID: 2038547788760306464
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nara-navigator-walk_31
+      rect:
+        serializedVersion: 2
+        x: 700
+        y: 81
+        width: 182
+        height: 365
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 758a13fafca3164e0800000000000000
+      internalID: -1990244896649140137
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      nara-navigator-walk_0: -5313239139322878542
+      nara-navigator-walk_1: -2906221384235855246
+      nara-navigator-walk_10: -5938524958028533622
+      nara-navigator-walk_11: 6359864288257950732
+      nara-navigator-walk_12: -847812147408349992
+      nara-navigator-walk_13: 6118480623918647035
+      nara-navigator-walk_14: -3654312472920977150
+      nara-navigator-walk_15: 1565910086470179991
+      nara-navigator-walk_16: 7399821865193959059
+      nara-navigator-walk_17: -5874388803601252968
+      nara-navigator-walk_18: -3725714243996595859
+      nara-navigator-walk_19: 160628698047808331
+      nara-navigator-walk_2: -3168885447116317268
+      nara-navigator-walk_20: 3306713267889047803
+      nara-navigator-walk_21: 4808436153008050646
+      nara-navigator-walk_22: 4451041670072228008
+      nara-navigator-walk_23: 4646753611915254676
+      nara-navigator-walk_24: -9025604926713908451
+      nara-navigator-walk_25: 4758755731614600103
+      nara-navigator-walk_26: -5307425606872381887
+      nara-navigator-walk_27: 1157377826562093811
+      nara-navigator-walk_28: 9156106505264943929
+      nara-navigator-walk_29: 3515545731525308306
+      nara-navigator-walk_3: -1871276901395009671
+      nara-navigator-walk_30: 2038547788760306464
+      nara-navigator-walk_31: -1990244896649140137
+      nara-navigator-walk_4: 1948480971958311947
+      nara-navigator-walk_5: 7534057437762157512
+      nara-navigator-walk_6: 6861112407438470695
+      nara-navigator-walk_7: 2359371810602103352
+      nara-navigator-walk_8: 3603425368994261225
+      nara-navigator-walk_9: -2586898785258364171
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

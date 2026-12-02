@@ -1,0 +1,962 @@
+fileFormatVersion: 2
+guid: 22f841ad62faf434695e35a7482f3af3
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 8645411254912520084
+    second: dune-porter-walk_0
+  - first:
+      213: -7635084856877506649
+    second: dune-porter-walk_1
+  - first:
+      213: 8472605370085887581
+    second: dune-porter-walk_2
+  - first:
+      213: -1283498913678644541
+    second: dune-porter-walk_3
+  - first:
+      213: 1646342773172889135
+    second: dune-porter-walk_4
+  - first:
+      213: 3613706270847538971
+    second: dune-porter-walk_5
+  - first:
+      213: -57829274600639334
+    second: dune-porter-walk_6
+  - first:
+      213: 1193204225710581351
+    second: dune-porter-walk_7
+  - first:
+      213: -1438950695541294389
+    second: dune-porter-walk_8
+  - first:
+      213: -2632426053951056953
+    second: dune-porter-walk_9
+  - first:
+      213: -1868572560727180817
+    second: dune-porter-walk_10
+  - first:
+      213: 5757319634352626946
+    second: dune-porter-walk_11
+  - first:
+      213: 5416767227445316091
+    second: dune-porter-walk_12
+  - first:
+      213: -4481310499808949898
+    second: dune-porter-walk_13
+  - first:
+      213: 4803294509251403714
+    second: dune-porter-walk_14
+  - first:
+      213: -7287458319667965706
+    second: dune-porter-walk_15
+  - first:
+      213: -5651760792474922521
+    second: dune-porter-walk_16
+  - first:
+      213: 8370575646011693211
+    second: dune-porter-walk_17
+  - first:
+      213: 7513553569513032212
+    second: dune-porter-walk_18
+  - first:
+      213: 3943436767407119049
+    second: dune-porter-walk_19
+  - first:
+      213: 314169517566761365
+    second: dune-porter-walk_20
+  - first:
+      213: -212301083407328778
+    second: dune-porter-walk_21
+  - first:
+      213: 23590540215594612
+    second: dune-porter-walk_22
+  - first:
+      213: -8393700535824314945
+    second: dune-porter-walk_23
+  - first:
+      213: -200161335838477824
+    second: dune-porter-walk_24
+  - first:
+      213: 7642019639752681077
+    second: dune-porter-walk_25
+  - first:
+      213: -6781798076189607428
+    second: dune-porter-walk_26
+  - first:
+      213: 3700990491370999148
+    second: dune-porter-walk_27
+  - first:
+      213: 5052328840886905846
+    second: dune-porter-walk_28
+  - first:
+      213: 6654577915537453802
+    second: dune-porter-walk_29
+  - first:
+      213: -1831270228878952471
+    second: dune-porter-walk_30
+  - first:
+      213: 7068933027872686361
+    second: dune-porter-walk_31
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 1
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: dune-porter-walk_0
+      rect:
+        serializedVersion: 2
+        x: 72
+        y: 2648
+        width: 366
+        height: 338
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 49f89322bbbaaf770800000000000000
+      internalID: 8645411254912520084
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dune-porter-walk_1
+      rect:
+        serializedVersion: 2
+        x: 581
+        y: 2646
+        width: 369
+        height: 340
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7af1adb66caba0690800000000000000
+      internalID: -7635084856877506649
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dune-porter-walk_2
+      rect:
+        serializedVersion: 2
+        x: 1091
+        y: 2645
+        width: 371
+        height: 341
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d5e490eb1bdb49570800000000000000
+      internalID: 8472605370085887581
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dune-porter-walk_3
+      rect:
+        serializedVersion: 2
+        x: 1601
+        y: 2644
+        width: 373
+        height: 343
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3caa59cc988103ee0800000000000000
+      internalID: -1283498913678644541
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dune-porter-walk_4
+      rect:
+        serializedVersion: 2
+        x: 2112
+        y: 2644
+        width: 374
+        height: 344
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f26608d870cf8d610800000000000000
+      internalID: 1646342773172889135
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dune-porter-walk_5
+      rect:
+        serializedVersion: 2
+        x: 2623
+        y: 2645
+        width: 375
+        height: 344
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b17187405b6762230800000000000000
+      internalID: 3613706270847538971
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dune-porter-walk_6
+      rect:
+        serializedVersion: 2
+        x: 63
+        y: 2133
+        width: 375
+        height: 344
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a947fc5c49c823ff0800000000000000
+      internalID: -57829274600639334
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dune-porter-walk_7
+      rect:
+        serializedVersion: 2
+        x: 575
+        y: 2133
+        width: 375
+        height: 345
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 76669f1ebec1f8010800000000000000
+      internalID: 1193204225710581351
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dune-porter-walk_8
+      rect:
+        serializedVersion: 2
+        x: 1088
+        y: 2133
+        width: 374
+        height: 345
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bcab5fe57f1d70ce0800000000000000
+      internalID: -1438950695541294389
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dune-porter-walk_9
+      rect:
+        serializedVersion: 2
+        x: 1601
+        y: 2133
+        width: 373
+        height: 345
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7c393cc737eb77bd0800000000000000
+      internalID: -2632426053951056953
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dune-porter-walk_10
+      rect:
+        serializedVersion: 2
+        x: 2115
+        y: 2133
+        width: 371
+        height: 344
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fe970d8f72f7116e0800000000000000
+      internalID: -1868572560727180817
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dune-porter-walk_11
+      rect:
+        serializedVersion: 2
+        x: 2629
+        y: 2133
+        width: 369
+        height: 344
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 20d58ff24bb16ef40800000000000000
+      internalID: 5757319634352626946
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dune-porter-walk_12
+      rect:
+        serializedVersion: 2
+        x: 72
+        y: 1620
+        width: 366
+        height: 344
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bf90bd618193c2b40800000000000000
+      internalID: 5416767227445316091
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dune-porter-walk_13
+      rect:
+        serializedVersion: 2
+        x: 587
+        y: 1620
+        width: 363
+        height: 343
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 679c8aae7df2fc1c0800000000000000
+      internalID: -4481310499808949898
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dune-porter-walk_14
+      rect:
+        serializedVersion: 2
+        x: 1102
+        y: 1621
+        width: 360
+        height: 341
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2cf938f38eab8a240800000000000000
+      internalID: 4803294509251403714
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dune-porter-walk_15
+      rect:
+        serializedVersion: 2
+        x: 1617
+        y: 1622
+        width: 357
+        height: 340
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6f0d9b4d44fbdda90800000000000000
+      internalID: -7287458319667965706
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dune-porter-walk_16
+      rect:
+        serializedVersion: 2
+        x: 2132
+        y: 1624
+        width: 354
+        height: 338
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7e15d09e089e091b0800000000000000
+      internalID: -5651760792474922521
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dune-porter-walk_17
+      rect:
+        serializedVersion: 2
+        x: 2647
+        y: 1622
+        width: 351
+        height: 340
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b98101a63324a2470800000000000000
+      internalID: 8370575646011693211
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dune-porter-walk_18
+      rect:
+        serializedVersion: 2
+        x: 89
+        y: 1109
+        width: 349
+        height: 341
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 41a41b7b921854860800000000000000
+      internalID: 7513553569513032212
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dune-porter-walk_19
+      rect:
+        serializedVersion: 2
+        x: 603
+        y: 1108
+        width: 346
+        height: 343
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9ca1483c8d6e9b630800000000000000
+      internalID: 3943436767407119049
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dune-porter-walk_20
+      rect:
+        serializedVersion: 2
+        x: 1117
+        y: 1108
+        width: 344
+        height: 343
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 59992ddf2872c5400800000000000000
+      internalID: 314169517566761365
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dune-porter-walk_21
+      rect:
+        serializedVersion: 2
+        x: 1630
+        y: 1109
+        width: 343
+        height: 343
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6f9531a1a41cd0df0800000000000000
+      internalID: -212301083407328778
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dune-porter-walk_22
+      rect:
+        serializedVersion: 2
+        x: 2142
+        y: 1109
+        width: 343
+        height: 344
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 47e2c99a87fc35000800000000000000
+      internalID: 23590540215594612
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dune-porter-walk_23
+      rect:
+        serializedVersion: 2
+        x: 2654
+        y: 1109
+        width: 343
+        height: 344
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fbd8f2b95d5938b80800000000000000
+      internalID: -8393700535824314945
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dune-porter-walk_24
+      rect:
+        serializedVersion: 2
+        x: 93
+        y: 597
+        width: 344
+        height: 344
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 00274975352e83df0800000000000000
+      internalID: -200161335838477824
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dune-porter-walk_25
+      rect:
+        serializedVersion: 2
+        x: 603
+        y: 597
+        width: 346
+        height: 344
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 576640a8f58ed0a60800000000000000
+      internalID: 7642019639752681077
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dune-porter-walk_26
+      rect:
+        serializedVersion: 2
+        x: 1113
+        y: 597
+        width: 348
+        height: 344
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cf97a4ac49632e1a0800000000000000
+      internalID: -6781798076189607428
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dune-porter-walk_27
+      rect:
+        serializedVersion: 2
+        x: 1623
+        y: 597
+        width: 350
+        height: 343
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c6d44434e3f8c5330800000000000000
+      internalID: 3700990491370999148
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dune-porter-walk_28
+      rect:
+        serializedVersion: 2
+        x: 2132
+        y: 596
+        width: 353
+        height: 343
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6fb6689ff4a7d1640800000000000000
+      internalID: 5052328840886905846
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dune-porter-walk_29
+      rect:
+        serializedVersion: 2
+        x: 2640
+        y: 596
+        width: 357
+        height: 343
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ae2f4c15b5fc95c50800000000000000
+      internalID: 6654577915537453802
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dune-porter-walk_30
+      rect:
+        serializedVersion: 2
+        x: 77
+        y: 85
+        width: 361
+        height: 341
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9e7fbe7ed650696e0800000000000000
+      internalID: -1831270228878952471
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dune-porter-walk_31
+      rect:
+        serializedVersion: 2
+        x: 586
+        y: 86
+        width: 364
+        height: 340
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 911c063d225e91260800000000000000
+      internalID: 7068933027872686361
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      dune-porter-walk_0: 8645411254912520084
+      dune-porter-walk_1: -7635084856877506649
+      dune-porter-walk_10: -1868572560727180817
+      dune-porter-walk_11: 5757319634352626946
+      dune-porter-walk_12: 5416767227445316091
+      dune-porter-walk_13: -4481310499808949898
+      dune-porter-walk_14: 4803294509251403714
+      dune-porter-walk_15: -7287458319667965706
+      dune-porter-walk_16: -5651760792474922521
+      dune-porter-walk_17: 8370575646011693211
+      dune-porter-walk_18: 7513553569513032212
+      dune-porter-walk_19: 3943436767407119049
+      dune-porter-walk_2: 8472605370085887581
+      dune-porter-walk_20: 314169517566761365
+      dune-porter-walk_21: -212301083407328778
+      dune-porter-walk_22: 23590540215594612
+      dune-porter-walk_23: -8393700535824314945
+      dune-porter-walk_24: -200161335838477824
+      dune-porter-walk_25: 7642019639752681077
+      dune-porter-walk_26: -6781798076189607428
+      dune-porter-walk_27: 3700990491370999148
+      dune-porter-walk_28: 5052328840886905846
+      dune-porter-walk_29: 6654577915537453802
+      dune-porter-walk_3: -1283498913678644541
+      dune-porter-walk_30: -1831270228878952471
+      dune-porter-walk_31: 7068933027872686361
+      dune-porter-walk_4: 1646342773172889135
+      dune-porter-walk_5: 3613706270847538971
+      dune-porter-walk_6: -57829274600639334
+      dune-porter-walk_7: 1193204225710581351
+      dune-porter-walk_8: -1438950695541294389
+      dune-porter-walk_9: -2632426053951056953
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -1,0 +1,936 @@
+fileFormatVersion: 2
+guid: a7176ee272ff5eb4282383c037fb5303
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -6967166992613260335
+    second: Stormy_Mountains_Rain_0
+  - first:
+      213: 8861395980066514222
+    second: Stormy_Mountains_Rain_1
+  - first:
+      213: 1712330184018836263
+    second: Stormy_Mountains_Rain_2
+  - first:
+      213: -7108271159688818932
+    second: Stormy_Mountains_Rain_3
+  - first:
+      213: 1485446055068672999
+    second: Stormy_Mountains_Rain_4
+  - first:
+      213: -8346123225239240446
+    second: Stormy_Mountains_Rain_5
+  - first:
+      213: 1042571167264719275
+    second: Stormy_Mountains_Rain_6
+  - first:
+      213: -3775690423305350198
+    second: Stormy_Mountains_Rain_7
+  - first:
+      213: -1783491144231636771
+    second: Stormy_Mountains_Rain_8
+  - first:
+      213: -7949391848494718524
+    second: Stormy_Mountains_Rain_9
+  - first:
+      213: -8732933272551882218
+    second: Stormy_Mountains_Rain_10
+  - first:
+      213: -4763929923729627592
+    second: Stormy_Mountains_Rain_11
+  - first:
+      213: 4975117644000572451
+    second: Stormy_Mountains_Rain_12
+  - first:
+      213: -4729442600969424936
+    second: Stormy_Mountains_Rain_13
+  - first:
+      213: -2589568195882826148
+    second: Stormy_Mountains_Rain_14
+  - first:
+      213: -4343745583508396300
+    second: Stormy_Mountains_Rain_15
+  - first:
+      213: -1814478137156621834
+    second: Stormy_Mountains_Rain_16
+  - first:
+      213: 3366870377908116360
+    second: Stormy_Mountains_Rain_17
+  - first:
+      213: -3288044846523218828
+    second: Stormy_Mountains_Rain_18
+  - first:
+      213: 2634694990021752035
+    second: Stormy_Mountains_Rain_19
+  - first:
+      213: 8736260029282503076
+    second: Stormy_Mountains_Rain_20
+  - first:
+      213: -5967655269952252874
+    second: Stormy_Mountains_Rain_21
+  - first:
+      213: -6142008390612274054
+    second: Stormy_Mountains_Rain_22
+  - first:
+      213: -3480720392066558261
+    second: Stormy_Mountains_Rain_23
+  - first:
+      213: -2977088608876830489
+    second: Stormy_Mountains_Rain_24
+  - first:
+      213: -2230008536291219354
+    second: Stormy_Mountains_Rain_25
+  - first:
+      213: -4709795903658893749
+    second: Stormy_Mountains_Rain_26
+  - first:
+      213: 3050533263207374926
+    second: Stormy_Mountains_Rain_27
+  - first:
+      213: 8480070424584621591
+    second: Stormy_Mountains_Rain_28
+  - first:
+      213: 6185824258395910154
+    second: Stormy_Mountains_Rain_29
+  - first:
+      213: -5633162183400227594
+    second: Stormy_Mountains_Rain_30
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Stormy_Mountains_Rain_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 575
+        width: 45
+        height: 122
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1d3c57aa886af4f90800000000000000
+      internalID: -6967166992613260335
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Stormy_Mountains_Rain_1
+      rect:
+        serializedVersion: 2
+        x: 213
+        y: 641
+        width: 30
+        height: 79
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e2560f5b1b00afa70800000000000000
+      internalID: 8861395980066514222
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Stormy_Mountains_Rain_2
+      rect:
+        serializedVersion: 2
+        x: 399
+        y: 575
+        width: 46
+        height: 145
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 72b3f94ea3b63c710800000000000000
+      internalID: 1712330184018836263
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Stormy_Mountains_Rain_3
+      rect:
+        serializedVersion: 2
+        x: 613
+        y: 651
+        width: 24
+        height: 69
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c0f089f9a095a5d90800000000000000
+      internalID: -7108271159688818932
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Stormy_Mountains_Rain_4
+      rect:
+        serializedVersion: 2
+        x: 895
+        y: 575
+        width: 20
+        height: 145
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7e3af5d115d5d9410800000000000000
+      internalID: 1485446055068672999
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Stormy_Mountains_Rain_5
+      rect:
+        serializedVersion: 2
+        x: 1073
+        y: 639
+        width: 28
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2014af3752d9c2c80800000000000000
+      internalID: -8346123225239240446
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Stormy_Mountains_Rain_6
+      rect:
+        serializedVersion: 2
+        x: 1271
+        y: 695
+        width: 9
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ba1c0ede3f4f77e00800000000000000
+      internalID: 1042571167264719275
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Stormy_Mountains_Rain_7
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 431
+        width: 33
+        height: 114
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ac35a01809d0a9bc0800000000000000
+      internalID: -3775690423305350198
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Stormy_Mountains_Rain_8
+      rect:
+        serializedVersion: 2
+        x: 369
+        y: 431
+        width: 42
+        height: 146
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dd0b400f044cf37e0800000000000000
+      internalID: -1783491144231636771
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Stormy_Mountains_Rain_9
+      rect:
+        serializedVersion: 2
+        x: 617
+        y: 431
+        width: 50
+        height: 146
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4c126124b361ea190800000000000000
+      internalID: -7949391848494718524
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Stormy_Mountains_Rain_10
+      rect:
+        serializedVersion: 2
+        x: 655
+        y: 527
+        width: 48
+        height: 140
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6120b5a25736ec680800000000000000
+      internalID: -8732933272551882218
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Stormy_Mountains_Rain_11
+      rect:
+        serializedVersion: 2
+        x: 945
+        y: 429
+        width: 34
+        height: 148
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 836ed3989fe13edb0800000000000000
+      internalID: -4763929923729627592
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Stormy_Mountains_Rain_12
+      rect:
+        serializedVersion: 2
+        x: 1021
+        y: 519
+        width: 48
+        height: 126
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 324be6e432b2b0540800000000000000
+      internalID: 4975117644000572451
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Stormy_Mountains_Rain_13
+      rect:
+        serializedVersion: 2
+        x: 1269
+        y: 543
+        width: 11
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8df2e971305ad5eb0800000000000000
+      internalID: -4729442600969424936
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Stormy_Mountains_Rain_14
+      rect:
+        serializedVersion: 2
+        x: 149
+        y: 285
+        width: 48
+        height: 150
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c5641ca2271001cd0800000000000000
+      internalID: -2589568195882826148
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Stormy_Mountains_Rain_15
+      rect:
+        serializedVersion: 2
+        x: 151
+        y: 345
+        width: 50
+        height: 164
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4f66f4ce76ae7b3c0800000000000000
+      internalID: -4343745583508396300
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Stormy_Mountains_Rain_16
+      rect:
+        serializedVersion: 2
+        x: 341
+        y: 285
+        width: 32
+        height: 148
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6f9211e6fbda1d6e0800000000000000
+      internalID: -1814478137156621834
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Stormy_Mountains_Rain_17
+      rect:
+        serializedVersion: 2
+        x: 537
+        y: 219
+        width: 42
+        height: 148
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 88b9fff25c689be20800000000000000
+      internalID: 3366870377908116360
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Stormy_Mountains_Rain_18
+      rect:
+        serializedVersion: 2
+        x: 611
+        y: 283
+        width: 36
+        height: 150
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4740e6502a48e52d0800000000000000
+      internalID: -3288044846523218828
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Stormy_Mountains_Rain_19
+      rect:
+        serializedVersion: 2
+        x: 815
+        y: 285
+        width: 34
+        height: 148
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3e47fbb5221509420800000000000000
+      internalID: 2634694990021752035
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Stormy_Mountains_Rain_20
+      rect:
+        serializedVersion: 2
+        x: 1055
+        y: 285
+        width: 44
+        height: 148
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4a9c3deb53e6d3970800000000000000
+      internalID: 8736260029282503076
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Stormy_Mountains_Rain_21
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 143
+        width: 25
+        height: 68
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 63412846621ae2da0800000000000000
+      internalID: -5967655269952252874
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Stormy_Mountains_Rain_22
+      rect:
+        serializedVersion: 2
+        x: 263
+        y: 63
+        width: 38
+        height: 158
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a74361619e333caa0800000000000000
+      internalID: -6142008390612274054
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Stormy_Mountains_Rain_23
+      rect:
+        serializedVersion: 2
+        x: 293
+        y: 143
+        width: 38
+        height: 144
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bc61a6cbe3ff1bfc0800000000000000
+      internalID: -3480720392066558261
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Stormy_Mountains_Rain_24
+      rect:
+        serializedVersion: 2
+        x: 607
+        y: 141
+        width: 44
+        height: 144
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7e0e80bfea14fa6d0800000000000000
+      internalID: -2977088608876830489
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Stormy_Mountains_Rain_25
+      rect:
+        serializedVersion: 2
+        x: 893
+        y: 141
+        width: 32
+        height: 148
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 668e5442d0b6d01e0800000000000000
+      internalID: -2230008536291219354
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Stormy_Mountains_Rain_26
+      rect:
+        serializedVersion: 2
+        x: 1251
+        y: 209
+        width: 29
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b4e52d5449173aeb0800000000000000
+      internalID: -4709795903658893749
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Stormy_Mountains_Rain_27
+      rect:
+        serializedVersion: 2
+        x: 117
+        y: 0
+        width: 28
+        height: 145
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e402df827dba55a20800000000000000
+      internalID: 3050533263207374926
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Stormy_Mountains_Rain_28
+      rect:
+        serializedVersion: 2
+        x: 477
+        y: 0
+        width: 42
+        height: 143
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 71e89af2f134fa570800000000000000
+      internalID: 8480070424584621591
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Stormy_Mountains_Rain_29
+      rect:
+        serializedVersion: 2
+        x: 535
+        y: 0
+        width: 14
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a00beac936678d550800000000000000
+      internalID: 6185824258395910154
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Stormy_Mountains_Rain_30
+      rect:
+        serializedVersion: 2
+        x: 847
+        y: 0
+        width: 40
+        height: 145
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6fcf34807dcf2d1b0800000000000000
+      internalID: -5633162183400227594
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Stormy_Mountains_Rain_0: -6967166992613260335
+      Stormy_Mountains_Rain_1: 8861395980066514222
+      Stormy_Mountains_Rain_10: -8732933272551882218
+      Stormy_Mountains_Rain_11: -4763929923729627592
+      Stormy_Mountains_Rain_12: 4975117644000572451
+      Stormy_Mountains_Rain_13: -4729442600969424936
+      Stormy_Mountains_Rain_14: -2589568195882826148
+      Stormy_Mountains_Rain_15: -4343745583508396300
+      Stormy_Mountains_Rain_16: -1814478137156621834
+      Stormy_Mountains_Rain_17: 3366870377908116360
+      Stormy_Mountains_Rain_18: -3288044846523218828
+      Stormy_Mountains_Rain_19: 2634694990021752035
+      Stormy_Mountains_Rain_2: 1712330184018836263
+      Stormy_Mountains_Rain_20: 8736260029282503076
+      Stormy_Mountains_Rain_21: -5967655269952252874
+      Stormy_Mountains_Rain_22: -6142008390612274054
+      Stormy_Mountains_Rain_23: -3480720392066558261
+      Stormy_Mountains_Rain_24: -2977088608876830489
+      Stormy_Mountains_Rain_25: -2230008536291219354
+      Stormy_Mountains_Rain_26: -4709795903658893749
+      Stormy_Mountains_Rain_27: 3050533263207374926
+      Stormy_Mountains_Rain_28: 8480070424584621591
+      Stormy_Mountains_Rain_29: 6185824258395910154
+      Stormy_Mountains_Rain_3: -7108271159688818932
+      Stormy_Mountains_Rain_30: -5633162183400227594
+      Stormy_Mountains_Rain_4: 1485446055068672999
+      Stormy_Mountains_Rain_5: -8346123225239240446
+      Stormy_Mountains_Rain_6: 1042571167264719275
+      Stormy_Mountains_Rain_7: -3775690423305350198
+      Stormy_Mountains_Rain_8: -1783491144231636771
+      Stormy_Mountains_Rain_9: -7949391848494718524
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

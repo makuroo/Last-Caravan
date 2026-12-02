@@ -1,0 +1,962 @@
+fileFormatVersion: 2
+guid: a7d0f87cc4361ce42ad1952804db9eac
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -5174349337853581785
+    second: silk-ribbon-flow_0
+  - first:
+      213: 8209254209261969214
+    second: silk-ribbon-flow_1
+  - first:
+      213: -1782388994880929337
+    second: silk-ribbon-flow_2
+  - first:
+      213: -2485876291534093936
+    second: silk-ribbon-flow_3
+  - first:
+      213: 8480824059060531929
+    second: silk-ribbon-flow_4
+  - first:
+      213: 3900566323781023541
+    second: silk-ribbon-flow_5
+  - first:
+      213: -4896426537364208755
+    second: silk-ribbon-flow_6
+  - first:
+      213: -2041710498514708859
+    second: silk-ribbon-flow_7
+  - first:
+      213: 4731436939894326424
+    second: silk-ribbon-flow_8
+  - first:
+      213: -5668720244145178198
+    second: silk-ribbon-flow_9
+  - first:
+      213: -1778213495991919517
+    second: silk-ribbon-flow_10
+  - first:
+      213: -6169842136058004792
+    second: silk-ribbon-flow_11
+  - first:
+      213: -8573544017260404132
+    second: silk-ribbon-flow_12
+  - first:
+      213: 5475563830824487733
+    second: silk-ribbon-flow_13
+  - first:
+      213: -2450005776564634060
+    second: silk-ribbon-flow_14
+  - first:
+      213: 5217135350350579573
+    second: silk-ribbon-flow_15
+  - first:
+      213: 6042184520328477411
+    second: silk-ribbon-flow_16
+  - first:
+      213: -5761473971947781168
+    second: silk-ribbon-flow_17
+  - first:
+      213: 6888202858549917536
+    second: silk-ribbon-flow_18
+  - first:
+      213: 4888017610416958009
+    second: silk-ribbon-flow_19
+  - first:
+      213: 778752974728583180
+    second: silk-ribbon-flow_20
+  - first:
+      213: 1604348771571990308
+    second: silk-ribbon-flow_21
+  - first:
+      213: -2143542753834986383
+    second: silk-ribbon-flow_22
+  - first:
+      213: -7719415405028306038
+    second: silk-ribbon-flow_23
+  - first:
+      213: 2267405019006922026
+    second: silk-ribbon-flow_24
+  - first:
+      213: 2801588643119397817
+    second: silk-ribbon-flow_25
+  - first:
+      213: -3589698646157857422
+    second: silk-ribbon-flow_26
+  - first:
+      213: 3047177504284706003
+    second: silk-ribbon-flow_27
+  - first:
+      213: 7707852235875295021
+    second: silk-ribbon-flow_28
+  - first:
+      213: 3254699916551937889
+    second: silk-ribbon-flow_29
+  - first:
+      213: -2140684452294115251
+    second: silk-ribbon-flow_30
+  - first:
+      213: -984357951733488022
+    second: silk-ribbon-flow_31
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 1
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: silk-ribbon-flow_0
+      rect:
+        serializedVersion: 2
+        x: 81
+        y: 2758
+        width: 352
+        height: 101
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 726a57d21b40138b0800000000000000
+      internalID: -5174349337853581785
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: silk-ribbon-flow_1
+      rect:
+        serializedVersion: 2
+        x: 593
+        y: 2758
+        width: 352
+        height: 101
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e3f90f575312de170800000000000000
+      internalID: 8209254209261969214
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: silk-ribbon-flow_2
+      rect:
+        serializedVersion: 2
+        x: 1105
+        y: 2758
+        width: 352
+        height: 101
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7c18e8417aea347e0800000000000000
+      internalID: -1782388994880929337
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: silk-ribbon-flow_3
+      rect:
+        serializedVersion: 2
+        x: 1617
+        y: 2757
+        width: 352
+        height: 102
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0918b8ffea4608dd0800000000000000
+      internalID: -2485876291534093936
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: silk-ribbon-flow_4
+      rect:
+        serializedVersion: 2
+        x: 2129
+        y: 2757
+        width: 352
+        height: 103
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9d2b3e26c80f1b570800000000000000
+      internalID: 8480824059060531929
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: silk-ribbon-flow_5
+      rect:
+        serializedVersion: 2
+        x: 2641
+        y: 2757
+        width: 352
+        height: 103
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 537b1d7c768912630800000000000000
+      internalID: 3900566323781023541
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: silk-ribbon-flow_6
+      rect:
+        serializedVersion: 2
+        x: 81
+        y: 2244
+        width: 352
+        height: 104
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d834c93b1066c0cb0800000000000000
+      internalID: -4896426537364208755
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: silk-ribbon-flow_7
+      rect:
+        serializedVersion: 2
+        x: 593
+        y: 2244
+        width: 352
+        height: 104
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 58658d97e136aa3e0800000000000000
+      internalID: -2041710498514708859
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: silk-ribbon-flow_8
+      rect:
+        serializedVersion: 2
+        x: 1105
+        y: 2244
+        width: 352
+        height: 104
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 894009f14d079a140800000000000000
+      internalID: 4731436939894326424
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: silk-ribbon-flow_9
+      rect:
+        serializedVersion: 2
+        x: 1617
+        y: 2244
+        width: 352
+        height: 104
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aa939acd8f8a451b0800000000000000
+      internalID: -5668720244145178198
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: silk-ribbon-flow_10
+      rect:
+        serializedVersion: 2
+        x: 2129
+        y: 2244
+        width: 352
+        height: 104
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 36c989c2f348257e0800000000000000
+      internalID: -1778213495991919517
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: silk-ribbon-flow_11
+      rect:
+        serializedVersion: 2
+        x: 2641
+        y: 2245
+        width: 352
+        height: 103
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8ca76083441506aa0800000000000000
+      internalID: -6169842136058004792
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: silk-ribbon-flow_12
+      rect:
+        serializedVersion: 2
+        x: 81
+        y: 1733
+        width: 352
+        height: 103
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c52a4011427a40980800000000000000
+      internalID: -8573544017260404132
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: silk-ribbon-flow_13
+      rect:
+        serializedVersion: 2
+        x: 593
+        y: 1733
+        width: 352
+        height: 102
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 53b45491b4c1dfb40800000000000000
+      internalID: 5475563830824487733
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: silk-ribbon-flow_14
+      rect:
+        serializedVersion: 2
+        x: 1105
+        y: 1734
+        width: 352
+        height: 101
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 43eb5361ab4dffdd0800000000000000
+      internalID: -2450005776564634060
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: silk-ribbon-flow_15
+      rect:
+        serializedVersion: 2
+        x: 1617
+        y: 1734
+        width: 352
+        height: 101
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 57787c6a5fcf66840800000000000000
+      internalID: 5217135350350579573
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: silk-ribbon-flow_16
+      rect:
+        serializedVersion: 2
+        x: 2129
+        y: 1734
+        width: 352
+        height: 101
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3eafa81fec62ad350800000000000000
+      internalID: 6042184520328477411
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: silk-ribbon-flow_17
+      rect:
+        serializedVersion: 2
+        x: 2641
+        y: 1735
+        width: 352
+        height: 103
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0d3c467b2f12b00b0800000000000000
+      internalID: -5761473971947781168
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: silk-ribbon-flow_18
+      rect:
+        serializedVersion: 2
+        x: 81
+        y: 1223
+        width: 352
+        height: 105
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 067b2bc2100d79f50800000000000000
+      internalID: 6888202858549917536
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: silk-ribbon-flow_19
+      rect:
+        serializedVersion: 2
+        x: 593
+        y: 1223
+        width: 352
+        height: 107
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 93aa1cc6e1ab5d340800000000000000
+      internalID: 4888017610416958009
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: silk-ribbon-flow_20
+      rect:
+        serializedVersion: 2
+        x: 1105
+        y: 1223
+        width: 352
+        height: 109
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c08d97a54bfaeca00800000000000000
+      internalID: 778752974728583180
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: silk-ribbon-flow_21
+      rect:
+        serializedVersion: 2
+        x: 1617
+        y: 1223
+        width: 352
+        height: 110
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 42ff16125bac34610800000000000000
+      internalID: 1604348771571990308
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: silk-ribbon-flow_22
+      rect:
+        serializedVersion: 2
+        x: 2129
+        y: 1223
+        width: 352
+        height: 111
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1749dcce83b9042e0800000000000000
+      internalID: -2143542753834986383
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: silk-ribbon-flow_23
+      rect:
+        serializedVersion: 2
+        x: 2641
+        y: 1223
+        width: 352
+        height: 112
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a831c9d96902fd490800000000000000
+      internalID: -7719415405028306038
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: silk-ribbon-flow_24
+      rect:
+        serializedVersion: 2
+        x: 81
+        y: 711
+        width: 352
+        height: 112
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a2d68dff9d0777f10800000000000000
+      internalID: 2267405019006922026
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: silk-ribbon-flow_25
+      rect:
+        serializedVersion: 2
+        x: 593
+        y: 711
+        width: 352
+        height: 112
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9bb76e7070e31e620800000000000000
+      internalID: 2801588643119397817
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: silk-ribbon-flow_26
+      rect:
+        serializedVersion: 2
+        x: 1105
+        y: 711
+        width: 352
+        height: 111
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 27d6f01b914de2ec0800000000000000
+      internalID: -3589698646157857422
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: silk-ribbon-flow_27
+      rect:
+        serializedVersion: 2
+        x: 1617
+        y: 711
+        width: 352
+        height: 110
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3d48376abcfb94a20800000000000000
+      internalID: 3047177504284706003
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: silk-ribbon-flow_28
+      rect:
+        serializedVersion: 2
+        x: 2129
+        y: 711
+        width: 352
+        height: 109
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d2f1c8445cac7fa60800000000000000
+      internalID: 7707852235875295021
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: silk-ribbon-flow_29
+      rect:
+        serializedVersion: 2
+        x: 2641
+        y: 711
+        width: 352
+        height: 107
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 16f529874540b2d20800000000000000
+      internalID: 3254699916551937889
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: silk-ribbon-flow_30
+      rect:
+        serializedVersion: 2
+        x: 81
+        y: 199
+        width: 352
+        height: 105
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d40cecc15d2ca42e0800000000000000
+      internalID: -2140684452294115251
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: silk-ribbon-flow_31
+      rect:
+        serializedVersion: 2
+        x: 593
+        y: 199
+        width: 352
+        height: 103
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a66281388abd652f0800000000000000
+      internalID: -984357951733488022
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      silk-ribbon-flow_0: -5174349337853581785
+      silk-ribbon-flow_1: 8209254209261969214
+      silk-ribbon-flow_10: -1778213495991919517
+      silk-ribbon-flow_11: -6169842136058004792
+      silk-ribbon-flow_12: -8573544017260404132
+      silk-ribbon-flow_13: 5475563830824487733
+      silk-ribbon-flow_14: -2450005776564634060
+      silk-ribbon-flow_15: 5217135350350579573
+      silk-ribbon-flow_16: 6042184520328477411
+      silk-ribbon-flow_17: -5761473971947781168
+      silk-ribbon-flow_18: 6888202858549917536
+      silk-ribbon-flow_19: 4888017610416958009
+      silk-ribbon-flow_2: -1782388994880929337
+      silk-ribbon-flow_20: 778752974728583180
+      silk-ribbon-flow_21: 1604348771571990308
+      silk-ribbon-flow_22: -2143542753834986383
+      silk-ribbon-flow_23: -7719415405028306038
+      silk-ribbon-flow_24: 2267405019006922026
+      silk-ribbon-flow_25: 2801588643119397817
+      silk-ribbon-flow_26: -3589698646157857422
+      silk-ribbon-flow_27: 3047177504284706003
+      silk-ribbon-flow_28: 7707852235875295021
+      silk-ribbon-flow_29: 3254699916551937889
+      silk-ribbon-flow_3: -2485876291534093936
+      silk-ribbon-flow_30: -2140684452294115251
+      silk-ribbon-flow_31: -984357951733488022
+      silk-ribbon-flow_4: 8480824059060531929
+      silk-ribbon-flow_5: 3900566323781023541
+      silk-ribbon-flow_6: -4896426537364208755
+      silk-ribbon-flow_7: -2041710498514708859
+      silk-ribbon-flow_8: 4731436939894326424
+      silk-ribbon-flow_9: -5668720244145178198
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

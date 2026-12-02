@@ -1,0 +1,1274 @@
+fileFormatVersion: 2
+guid: a6b1726c99c793b4db1b5014c0b2af17
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 7273807210558850896
+    second: spice-chest-open_0
+  - first:
+      213: 7408459060979551646
+    second: spice-chest-open_1
+  - first:
+      213: -5930805250323250799
+    second: spice-chest-open_2
+  - first:
+      213: -5893241633089916990
+    second: spice-chest-open_3
+  - first:
+      213: 1447421292804417606
+    second: spice-chest-open_4
+  - first:
+      213: 5003046986854840380
+    second: spice-chest-open_5
+  - first:
+      213: -843512381460275546
+    second: spice-chest-open_6
+  - first:
+      213: 1444881377623694028
+    second: spice-chest-open_7
+  - first:
+      213: -2677562034377922043
+    second: spice-chest-open_8
+  - first:
+      213: -2654554446394910380
+    second: spice-chest-open_9
+  - first:
+      213: -2483281450323053585
+    second: spice-chest-open_10
+  - first:
+      213: -6123979440177784181
+    second: spice-chest-open_11
+  - first:
+      213: -2854363737184629529
+    second: spice-chest-open_12
+  - first:
+      213: -3359686219319560939
+    second: spice-chest-open_13
+  - first:
+      213: 6346848989491137371
+    second: spice-chest-open_14
+  - first:
+      213: 4860788888526366127
+    second: spice-chest-open_15
+  - first:
+      213: 6309902017293393032
+    second: spice-chest-open_16
+  - first:
+      213: 6742124974038059385
+    second: spice-chest-open_17
+  - first:
+      213: -6858958968856155109
+    second: spice-chest-open_18
+  - first:
+      213: 1360782198918584015
+    second: spice-chest-open_19
+  - first:
+      213: 378218788873994543
+    second: spice-chest-open_20
+  - first:
+      213: 1248761916436916386
+    second: spice-chest-open_21
+  - first:
+      213: -8861938901580742545
+    second: spice-chest-open_22
+  - first:
+      213: -8113942228908767581
+    second: spice-chest-open_23
+  - first:
+      213: 5132423920124930354
+    second: spice-chest-open_24
+  - first:
+      213: 5001187764272072375
+    second: spice-chest-open_25
+  - first:
+      213: 1502935473038750091
+    second: spice-chest-open_26
+  - first:
+      213: -7534363227815163599
+    second: spice-chest-open_27
+  - first:
+      213: 5322766954317285203
+    second: spice-chest-open_28
+  - first:
+      213: 981469334614745192
+    second: spice-chest-open_29
+  - first:
+      213: 1872232478216610797
+    second: spice-chest-open_30
+  - first:
+      213: -6951908009735047023
+    second: spice-chest-open_31
+  - first:
+      213: 7260386423371961826
+    second: spice-chest-open_32
+  - first:
+      213: 6565246555015856641
+    second: spice-chest-open_33
+  - first:
+      213: -1955814114724396387
+    second: spice-chest-open_34
+  - first:
+      213: 6398551045952738434
+    second: spice-chest-open_35
+  - first:
+      213: 4521804937765677036
+    second: spice-chest-open_36
+  - first:
+      213: 2874682379179125345
+    second: spice-chest-open_37
+  - first:
+      213: -7302704006257533367
+    second: spice-chest-open_38
+  - first:
+      213: 3580336612705306696
+    second: spice-chest-open_39
+  - first:
+      213: -9179681394354956719
+    second: spice-chest-open_40
+  - first:
+      213: 998765687882054709
+    second: spice-chest-open_41
+  - first:
+      213: 1996551308666089171
+    second: spice-chest-open_42
+  - first:
+      213: -8418460076974204237
+    second: spice-chest-open_43
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 1
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: spice-chest-open_0
+      rect:
+        serializedVersion: 2
+        x: 120
+        y: 2128
+        width: 270
+        height: 206
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0570906ae11c1f460800000000000000
+      internalID: 7273807210558850896
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spice-chest-open_1
+      rect:
+        serializedVersion: 2
+        x: 632
+        y: 2128
+        width: 270
+        height: 207
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e9dc5b6a34220d660800000000000000
+      internalID: 7408459060979551646
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spice-chest-open_2
+      rect:
+        serializedVersion: 2
+        x: 1144
+        y: 2128
+        width: 270
+        height: 209
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 191067e2c0c81bda0800000000000000
+      internalID: -5930805250323250799
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spice-chest-open_3
+      rect:
+        serializedVersion: 2
+        x: 1656
+        y: 2128
+        width: 270
+        height: 212
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2cfe12c55fff63ea0800000000000000
+      internalID: -5893241633089916990
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spice-chest-open_4
+      rect:
+        serializedVersion: 2
+        x: 2168
+        y: 2128
+        width: 270
+        height: 216
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 648a1fd3ff5461410800000000000000
+      internalID: 1447421292804417606
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spice-chest-open_5
+      rect:
+        serializedVersion: 2
+        x: 2680
+        y: 2128
+        width: 270
+        height: 220
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c38321e2ab46e6540800000000000000
+      internalID: 5003046986854840380
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spice-chest-open_6
+      rect:
+        serializedVersion: 2
+        x: 120
+        y: 1616
+        width: 270
+        height: 226
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6ae9a6b45fd3b44f0800000000000000
+      internalID: -843512381460275546
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spice-chest-open_7
+      rect:
+        serializedVersion: 2
+        x: 632
+        y: 1616
+        width: 270
+        height: 232
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cca56d725ff3d0410800000000000000
+      internalID: 1444881377623694028
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spice-chest-open_8
+      rect:
+        serializedVersion: 2
+        x: 1144
+        y: 1616
+        width: 270
+        height: 239
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 50ae4dc148367dad0800000000000000
+      internalID: -2677562034377922043
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spice-chest-open_9
+      rect:
+        serializedVersion: 2
+        x: 1656
+        y: 1616
+        width: 270
+        height: 246
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 45992b1abc0292bd0800000000000000
+      internalID: -2654554446394910380
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spice-chest-open_10
+      rect:
+        serializedVersion: 2
+        x: 2168
+        y: 1616
+        width: 270
+        height: 254
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fe37d2c8dac998dd0800000000000000
+      internalID: -2483281450323053585
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spice-chest-open_11
+      rect:
+        serializedVersion: 2
+        x: 2680
+        y: 1616
+        width: 270
+        height: 262
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b8a58683521430ba0800000000000000
+      internalID: -6123979440177784181
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spice-chest-open_12
+      rect:
+        serializedVersion: 2
+        x: 121
+        y: 1278
+        width: 269
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7ec8a59dd434368d0800000000000000
+      internalID: -2854363737184629529
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spice-chest-open_13
+      rect:
+        serializedVersion: 2
+        x: 633
+        y: 1288
+        width: 269
+        height: 94
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 515bea41f2fff51d0800000000000000
+      internalID: -3359686219319560939
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spice-chest-open_14
+      rect:
+        serializedVersion: 2
+        x: 1145
+        y: 1298
+        width: 269
+        height: 93
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b5b8aa56789841850800000000000000
+      internalID: 6346848989491137371
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spice-chest-open_15
+      rect:
+        serializedVersion: 2
+        x: 1657
+        y: 1307
+        width: 269
+        height: 92
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fa5a7c49dbdf47340800000000000000
+      internalID: 4860788888526366127
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spice-chest-open_16
+      rect:
+        serializedVersion: 2
+        x: 2170
+        y: 1316
+        width: 268
+        height: 92
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 88c1b441476419750800000000000000
+      internalID: 6309902017293393032
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spice-chest-open_17
+      rect:
+        serializedVersion: 2
+        x: 2681
+        y: 1326
+        width: 269
+        height: 90
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 97904dc41f6d09d50800000000000000
+      internalID: 6742124974038059385
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spice-chest-open_18
+      rect:
+        serializedVersion: 2
+        x: 120
+        y: 1104
+        width: 270
+        height: 184
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b1c695c782510d0a0800000000000000
+      internalID: -6858958968856155109
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spice-chest-open_19
+      rect:
+        serializedVersion: 2
+        x: 632
+        y: 1104
+        width: 270
+        height: 184
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fc6973f333872e210800000000000000
+      internalID: 1360782198918584015
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spice-chest-open_20
+      rect:
+        serializedVersion: 2
+        x: 1144
+        y: 1104
+        width: 270
+        height: 184
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f21863e0cf3bf3500800000000000000
+      internalID: 378218788873994543
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spice-chest-open_21
+      rect:
+        serializedVersion: 2
+        x: 1656
+        y: 1104
+        width: 270
+        height: 184
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2a82246c85e745110800000000000000
+      internalID: 1248761916436916386
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spice-chest-open_22
+      rect:
+        serializedVersion: 2
+        x: 2168
+        y: 1104
+        width: 270
+        height: 184
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f6080168581140580800000000000000
+      internalID: -8861938901580742545
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spice-chest-open_23
+      rect:
+        serializedVersion: 2
+        x: 2680
+        y: 1104
+        width: 270
+        height: 184
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3a60ad5488c756f80800000000000000
+      internalID: -8113942228908767581
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spice-chest-open_24
+      rect:
+        serializedVersion: 2
+        x: 121
+        y: 822
+        width: 269
+        height: 89
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 239a3c3dc580a3740800000000000000
+      internalID: 5132423920124930354
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spice-chest-open_25
+      rect:
+        serializedVersion: 2
+        x: 633
+        y: 831
+        width: 269
+        height: 88
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7b6877036c9c76540800000000000000
+      internalID: 5001187764272072375
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spice-chest-open_26
+      rect:
+        serializedVersion: 2
+        x: 1145
+        y: 838
+        width: 269
+        height: 88
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b81fece89df7bd410800000000000000
+      internalID: 1502935473038750091
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spice-chest-open_27
+      rect:
+        serializedVersion: 2
+        x: 1657
+        y: 845
+        width: 269
+        height: 87
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 139cf452090907790800000000000000
+      internalID: -7534363227815163599
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spice-chest-open_28
+      rect:
+        serializedVersion: 2
+        x: 2169
+        y: 852
+        width: 269
+        height: 85
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 357054ef7544ed940800000000000000
+      internalID: 5322766954317285203
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spice-chest-open_29
+      rect:
+        serializedVersion: 2
+        x: 2681
+        y: 857
+        width: 269
+        height: 85
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 860a6a7e821ee9d00800000000000000
+      internalID: 981469334614745192
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spice-chest-open_30
+      rect:
+        serializedVersion: 2
+        x: 120
+        y: 592
+        width: 270
+        height: 184
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: de3ec09f4818bf910800000000000000
+      internalID: 1872232478216610797
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spice-chest-open_31
+      rect:
+        serializedVersion: 2
+        x: 632
+        y: 592
+        width: 270
+        height: 184
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 198bc887f7cd58f90800000000000000
+      internalID: -6951908009735047023
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spice-chest-open_32
+      rect:
+        serializedVersion: 2
+        x: 1144
+        y: 592
+        width: 270
+        height: 184
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2e597212cf212c460800000000000000
+      internalID: 7260386423371961826
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spice-chest-open_33
+      rect:
+        serializedVersion: 2
+        x: 1656
+        y: 592
+        width: 270
+        height: 184
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 102c39625f07c1b50800000000000000
+      internalID: 6565246555015856641
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spice-chest-open_34
+      rect:
+        serializedVersion: 2
+        x: 2168
+        y: 592
+        width: 270
+        height: 184
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d92482dcc6d8bd4e0800000000000000
+      internalID: -1955814114724396387
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spice-chest-open_35
+      rect:
+        serializedVersion: 2
+        x: 2680
+        y: 592
+        width: 270
+        height: 184
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 284973b76483cc850800000000000000
+      internalID: 6398551045952738434
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spice-chest-open_36
+      rect:
+        serializedVersion: 2
+        x: 121
+        y: 349
+        width: 269
+        height: 85
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ce7612322ada0ce30800000000000000
+      internalID: 4521804937765677036
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spice-chest-open_37
+      rect:
+        serializedVersion: 2
+        x: 633
+        y: 352
+        width: 269
+        height: 85
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 16aeb05a46ce4e720800000000000000
+      internalID: 2874682379179125345
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spice-chest-open_38
+      rect:
+        serializedVersion: 2
+        x: 1145
+        y: 354
+        width: 269
+        height: 84
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 94e923fc56597aa90800000000000000
+      internalID: -7302704006257533367
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spice-chest-open_39
+      rect:
+        serializedVersion: 2
+        x: 1658
+        y: 355
+        width: 268
+        height: 84
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 84800a80e29efa130800000000000000
+      internalID: 3580336612705306696
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spice-chest-open_40
+      rect:
+        serializedVersion: 2
+        x: 120
+        y: 80
+        width: 270
+        height: 184
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 156d53a68683b9080800000000000000
+      internalID: -9179681394354956719
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spice-chest-open_41
+      rect:
+        serializedVersion: 2
+        x: 632
+        y: 80
+        width: 270
+        height: 184
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 53cfe08f9145cdd00800000000000000
+      internalID: 998765687882054709
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spice-chest-open_42
+      rect:
+        serializedVersion: 2
+        x: 1144
+        y: 80
+        width: 270
+        height: 184
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3de22e846dc25bb10800000000000000
+      internalID: 1996551308666089171
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spice-chest-open_43
+      rect:
+        serializedVersion: 2
+        x: 1656
+        y: 80
+        width: 270
+        height: 184
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3ba1524b92f9b2b80800000000000000
+      internalID: -8418460076974204237
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      spice-chest-open_0: 7273807210558850896
+      spice-chest-open_1: 7408459060979551646
+      spice-chest-open_10: -2483281450323053585
+      spice-chest-open_11: -6123979440177784181
+      spice-chest-open_12: -2854363737184629529
+      spice-chest-open_13: -3359686219319560939
+      spice-chest-open_14: 6346848989491137371
+      spice-chest-open_15: 4860788888526366127
+      spice-chest-open_16: 6309902017293393032
+      spice-chest-open_17: 6742124974038059385
+      spice-chest-open_18: -6858958968856155109
+      spice-chest-open_19: 1360782198918584015
+      spice-chest-open_2: -5930805250323250799
+      spice-chest-open_20: 378218788873994543
+      spice-chest-open_21: 1248761916436916386
+      spice-chest-open_22: -8861938901580742545
+      spice-chest-open_23: -8113942228908767581
+      spice-chest-open_24: 5132423920124930354
+      spice-chest-open_25: 5001187764272072375
+      spice-chest-open_26: 1502935473038750091
+      spice-chest-open_27: -7534363227815163599
+      spice-chest-open_28: 5322766954317285203
+      spice-chest-open_29: 981469334614745192
+      spice-chest-open_3: -5893241633089916990
+      spice-chest-open_30: 1872232478216610797
+      spice-chest-open_31: -6951908009735047023
+      spice-chest-open_32: 7260386423371961826
+      spice-chest-open_33: 6565246555015856641
+      spice-chest-open_34: -1955814114724396387
+      spice-chest-open_35: 6398551045952738434
+      spice-chest-open_36: 4521804937765677036
+      spice-chest-open_37: 2874682379179125345
+      spice-chest-open_38: -7302704006257533367
+      spice-chest-open_39: 3580336612705306696
+      spice-chest-open_4: 1447421292804417606
+      spice-chest-open_40: -9179681394354956719
+      spice-chest-open_41: 998765687882054709
+      spice-chest-open_42: 1996551308666089171
+      spice-chest-open_43: -8418460076974204237
+      spice-chest-open_5: 5003046986854840380
+      spice-chest-open_6: -843512381460275546
+      spice-chest-open_7: 1444881377623694028
+      spice-chest-open_8: -2677562034377922043
+      spice-chest-open_9: -2654554446394910380
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -1,0 +1,858 @@
+fileFormatVersion: 2
+guid: 2cf1e99323098364dbaa1635a0a8ac4e
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 5255791059435327948
+    second: nara-navigator-fan-map_0
+  - first:
+      213: 5458479962647300904
+    second: nara-navigator-fan-map_1
+  - first:
+      213: -777370898834732255
+    second: nara-navigator-fan-map_2
+  - first:
+      213: -4476627955230580621
+    second: nara-navigator-fan-map_3
+  - first:
+      213: 6499983005515882121
+    second: nara-navigator-fan-map_4
+  - first:
+      213: -4342065223505981684
+    second: nara-navigator-fan-map_5
+  - first:
+      213: -1376705532110205760
+    second: nara-navigator-fan-map_6
+  - first:
+      213: -2282511157457777889
+    second: nara-navigator-fan-map_7
+  - first:
+      213: 1989624669452232079
+    second: nara-navigator-fan-map_8
+  - first:
+      213: -1084490252770443061
+    second: nara-navigator-fan-map_9
+  - first:
+      213: -3027319236027555949
+    second: nara-navigator-fan-map_10
+  - first:
+      213: 7369523374523939838
+    second: nara-navigator-fan-map_11
+  - first:
+      213: -3609892835697735891
+    second: nara-navigator-fan-map_12
+  - first:
+      213: 5355328810546371019
+    second: nara-navigator-fan-map_13
+  - first:
+      213: 2539957216641733050
+    second: nara-navigator-fan-map_14
+  - first:
+      213: -1022150914395789654
+    second: nara-navigator-fan-map_15
+  - first:
+      213: 6724154318815653232
+    second: nara-navigator-fan-map_16
+  - first:
+      213: 7510591435204246865
+    second: nara-navigator-fan-map_17
+  - first:
+      213: -7982832594130507863
+    second: nara-navigator-fan-map_18
+  - first:
+      213: 8675509362452942351
+    second: nara-navigator-fan-map_19
+  - first:
+      213: -8777802910980414080
+    second: nara-navigator-fan-map_20
+  - first:
+      213: -2487515577001693569
+    second: nara-navigator-fan-map_21
+  - first:
+      213: -7191416283626624886
+    second: nara-navigator-fan-map_22
+  - first:
+      213: 1798215300462336427
+    second: nara-navigator-fan-map_23
+  - first:
+      213: 8997154574027250252
+    second: nara-navigator-fan-map_24
+  - first:
+      213: 1737585908777498430
+    second: nara-navigator-fan-map_25
+  - first:
+      213: -4483048918217456542
+    second: nara-navigator-fan-map_26
+  - first:
+      213: 2780927650338356794
+    second: nara-navigator-fan-map_27
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 1
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: nara-navigator-fan-map_0
+      rect:
+        serializedVersion: 2
+        x: 185
+        y: 2129
+        width: 184
+        height: 367
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cc111574f1250f840800000000000000
+      internalID: 5255791059435327948
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nara-navigator-fan-map_1
+      rect:
+        serializedVersion: 2
+        x: 697
+        y: 2129
+        width: 184
+        height: 366
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 82b0e231b9a60cb40800000000000000
+      internalID: 5458479962647300904
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nara-navigator-fan-map_2
+      rect:
+        serializedVersion: 2
+        x: 1210
+        y: 2129
+        width: 183
+        height: 366
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 12bca3449493635f0800000000000000
+      internalID: -777370898834732255
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nara-navigator-fan-map_3
+      rect:
+        serializedVersion: 2
+        x: 1723
+        y: 2129
+        width: 182
+        height: 366
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 370e5e8c792dfd1c0800000000000000
+      internalID: -4476627955230580621
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nara-navigator-fan-map_4
+      rect:
+        serializedVersion: 2
+        x: 2237
+        y: 2129
+        width: 180
+        height: 366
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 98e99d9ea14943a50800000000000000
+      internalID: 6499983005515882121
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nara-navigator-fan-map_5
+      rect:
+        serializedVersion: 2
+        x: 2751
+        y: 2129
+        width: 178
+        height: 365
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c0f49593fa2edb3c0800000000000000
+      internalID: -4342065223505981684
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nara-navigator-fan-map_6
+      rect:
+        serializedVersion: 2
+        x: 193
+        y: 1617
+        width: 176
+        height: 365
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0cc8146dc95f4ece0800000000000000
+      internalID: -1376705532110205760
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nara-navigator-fan-map_7
+      rect:
+        serializedVersion: 2
+        x: 705
+        y: 1617
+        width: 176
+        height: 365
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f1b0ddf0234e250e0800000000000000
+      internalID: -2282511157457777889
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nara-navigator-fan-map_8
+      rect:
+        serializedVersion: 2
+        x: 1217
+        y: 1617
+        width: 176
+        height: 365
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f85ed0b68119c9b10800000000000000
+      internalID: 1989624669452232079
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nara-navigator-fan-map_9
+      rect:
+        serializedVersion: 2
+        x: 1729
+        y: 1617
+        width: 176
+        height: 365
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bc08e396cdd13f0f0800000000000000
+      internalID: -1084490252770443061
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nara-navigator-fan-map_10
+      rect:
+        serializedVersion: 2
+        x: 2241
+        y: 1617
+        width: 176
+        height: 366
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 39fdedab13dccf5d0800000000000000
+      internalID: -3027319236027555949
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nara-navigator-fan-map_11
+      rect:
+        serializedVersion: 2
+        x: 2753
+        y: 1617
+        width: 176
+        height: 366
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: efbff66b67ec54660800000000000000
+      internalID: 7369523374523939838
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nara-navigator-fan-map_12
+      rect:
+        serializedVersion: 2
+        x: 193
+        y: 1105
+        width: 176
+        height: 366
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d27420b879517edc0800000000000000
+      internalID: -3609892835697735891
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nara-navigator-fan-map_13
+      rect:
+        serializedVersion: 2
+        x: 705
+        y: 1105
+        width: 179
+        height: 367
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bc91800fd23f15a40800000000000000
+      internalID: 5355328810546371019
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nara-navigator-fan-map_14
+      rect:
+        serializedVersion: 2
+        x: 1217
+        y: 1105
+        width: 182
+        height: 367
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ab1de9a91adbf3320800000000000000
+      internalID: 2539957216641733050
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nara-navigator-fan-map_15
+      rect:
+        serializedVersion: 2
+        x: 1729
+        y: 1105
+        width: 185
+        height: 367
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aa62990b82790d1f0800000000000000
+      internalID: -1022150914395789654
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nara-navigator-fan-map_16
+      rect:
+        serializedVersion: 2
+        x: 2241
+        y: 1105
+        width: 189
+        height: 368
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 07d6ae31abef05d50800000000000000
+      internalID: 6724154318815653232
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nara-navigator-fan-map_17
+      rect:
+        serializedVersion: 2
+        x: 2753
+        y: 1105
+        width: 192
+        height: 368
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 15db0741e1bfa3860800000000000000
+      internalID: 7510591435204246865
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nara-navigator-fan-map_18
+      rect:
+        serializedVersion: 2
+        x: 193
+        y: 593
+        width: 194
+        height: 368
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9a7e07dec08473190800000000000000
+      internalID: -7982832594130507863
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nara-navigator-fan-map_19
+      rect:
+        serializedVersion: 2
+        x: 705
+        y: 593
+        width: 197
+        height: 368
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f0e4592ecc9956870800000000000000
+      internalID: 8675509362452942351
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nara-navigator-fan-map_20
+      rect:
+        serializedVersion: 2
+        x: 1217
+        y: 593
+        width: 200
+        height: 368
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0856f9e52cafe2680800000000000000
+      internalID: -8777802910980414080
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nara-navigator-fan-map_21
+      rect:
+        serializedVersion: 2
+        x: 1729
+        y: 593
+        width: 202
+        height: 368
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f7e209b13c19a7dd0800000000000000
+      internalID: -2487515577001693569
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nara-navigator-fan-map_22
+      rect:
+        serializedVersion: 2
+        x: 2241
+        y: 593
+        width: 204
+        height: 368
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a88a976edf4f23c90800000000000000
+      internalID: -7191416283626624886
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nara-navigator-fan-map_23
+      rect:
+        serializedVersion: 2
+        x: 2753
+        y: 593
+        width: 206
+        height: 368
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ba9dab5d94b84f810800000000000000
+      internalID: 1798215300462336427
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nara-navigator-fan-map_24
+      rect:
+        serializedVersion: 2
+        x: 193
+        y: 81
+        width: 207
+        height: 368
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c4adc268a605cdc70800000000000000
+      internalID: 8997154574027250252
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nara-navigator-fan-map_25
+      rect:
+        serializedVersion: 2
+        x: 705
+        y: 81
+        width: 208
+        height: 367
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e37386b8d252d1810800000000000000
+      internalID: 1737585908777498430
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nara-navigator-fan-map_26
+      rect:
+        serializedVersion: 2
+        x: 1217
+        y: 81
+        width: 209
+        height: 367
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 26403f6d2c209c1c0800000000000000
+      internalID: -4483048918217456542
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nara-navigator-fan-map_27
+      rect:
+        serializedVersion: 2
+        x: 1729
+        y: 81
+        width: 209
+        height: 367
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a3eba78c6f6d79620800000000000000
+      internalID: 2780927650338356794
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      nara-navigator-fan-map_0: 5255791059435327948
+      nara-navigator-fan-map_1: 5458479962647300904
+      nara-navigator-fan-map_10: -3027319236027555949
+      nara-navigator-fan-map_11: 7369523374523939838
+      nara-navigator-fan-map_12: -3609892835697735891
+      nara-navigator-fan-map_13: 5355328810546371019
+      nara-navigator-fan-map_14: 2539957216641733050
+      nara-navigator-fan-map_15: -1022150914395789654
+      nara-navigator-fan-map_16: 6724154318815653232
+      nara-navigator-fan-map_17: 7510591435204246865
+      nara-navigator-fan-map_18: -7982832594130507863
+      nara-navigator-fan-map_19: 8675509362452942351
+      nara-navigator-fan-map_2: -777370898834732255
+      nara-navigator-fan-map_20: -8777802910980414080
+      nara-navigator-fan-map_21: -2487515577001693569
+      nara-navigator-fan-map_22: -7191416283626624886
+      nara-navigator-fan-map_23: 1798215300462336427
+      nara-navigator-fan-map_24: 8997154574027250252
+      nara-navigator-fan-map_25: 1737585908777498430
+      nara-navigator-fan-map_26: -4483048918217456542
+      nara-navigator-fan-map_27: 2780927650338356794
+      nara-navigator-fan-map_3: -4476627955230580621
+      nara-navigator-fan-map_4: 6499983005515882121
+      nara-navigator-fan-map_5: -4342065223505981684
+      nara-navigator-fan-map_6: -1376705532110205760
+      nara-navigator-fan-map_7: -2282511157457777889
+      nara-navigator-fan-map_8: 1989624669452232079
+      nara-navigator-fan-map_9: -1084490252770443061
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

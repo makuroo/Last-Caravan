@@ -1,0 +1,5 @@
+Original saffron-caravan graphics and animation source
+
+You may use and modify these assets in commercial or noncommercial games and other creative projects. You may share modified source with collaborators. Do not resell or redistribute the unmodified pack as a competing standalone asset library. Attribution is appreciated but optional.
+
+Included backgrounds were made with built-in image generation; prompts are supplied. This permission applies to the supplied work and makes no claim of exclusive rights over AI-generated material. No third-party characters, trademarks, font files or audio are included.

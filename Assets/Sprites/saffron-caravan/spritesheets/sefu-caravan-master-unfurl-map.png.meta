@@ -1,0 +1,858 @@
+fileFormatVersion: 2
+guid: b0b06a9a92231c043bbf7d0f85b18109
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 3271436535397778169
+    second: sefu-caravan-master-unfurl-map_0
+  - first:
+      213: -42380325828801904
+    second: sefu-caravan-master-unfurl-map_1
+  - first:
+      213: 3718279264708414650
+    second: sefu-caravan-master-unfurl-map_2
+  - first:
+      213: -8804675107880317952
+    second: sefu-caravan-master-unfurl-map_3
+  - first:
+      213: 3053164471710050572
+    second: sefu-caravan-master-unfurl-map_4
+  - first:
+      213: -6254793606654307968
+    second: sefu-caravan-master-unfurl-map_5
+  - first:
+      213: -6835087208142476813
+    second: sefu-caravan-master-unfurl-map_6
+  - first:
+      213: -1904532993657843345
+    second: sefu-caravan-master-unfurl-map_7
+  - first:
+      213: -6765249426744031161
+    second: sefu-caravan-master-unfurl-map_8
+  - first:
+      213: 2325678325800907190
+    second: sefu-caravan-master-unfurl-map_9
+  - first:
+      213: 2177741406405193250
+    second: sefu-caravan-master-unfurl-map_10
+  - first:
+      213: 4482714567583734438
+    second: sefu-caravan-master-unfurl-map_11
+  - first:
+      213: -8801385701612418299
+    second: sefu-caravan-master-unfurl-map_12
+  - first:
+      213: 8139930535580315466
+    second: sefu-caravan-master-unfurl-map_13
+  - first:
+      213: 2488849414235721829
+    second: sefu-caravan-master-unfurl-map_14
+  - first:
+      213: -7119610896291978986
+    second: sefu-caravan-master-unfurl-map_15
+  - first:
+      213: -4596773936348798100
+    second: sefu-caravan-master-unfurl-map_16
+  - first:
+      213: -657775561968646622
+    second: sefu-caravan-master-unfurl-map_17
+  - first:
+      213: -4479718050177456193
+    second: sefu-caravan-master-unfurl-map_18
+  - first:
+      213: 2714969108180095627
+    second: sefu-caravan-master-unfurl-map_19
+  - first:
+      213: -5447011724973715737
+    second: sefu-caravan-master-unfurl-map_20
+  - first:
+      213: -9183946114658877445
+    second: sefu-caravan-master-unfurl-map_21
+  - first:
+      213: 2166197344733950174
+    second: sefu-caravan-master-unfurl-map_22
+  - first:
+      213: 1683206980198728615
+    second: sefu-caravan-master-unfurl-map_23
+  - first:
+      213: -4642948148526209236
+    second: sefu-caravan-master-unfurl-map_24
+  - first:
+      213: 1419640391574889803
+    second: sefu-caravan-master-unfurl-map_25
+  - first:
+      213: -7228572211485793581
+    second: sefu-caravan-master-unfurl-map_26
+  - first:
+      213: 8680314841328362093
+    second: sefu-caravan-master-unfurl-map_27
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 1
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: sefu-caravan-master-unfurl-map_0
+      rect:
+        serializedVersion: 2
+        x: 98
+        y: 2128
+        width: 249
+        height: 351
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9f28e95323a766d20800000000000000
+      internalID: 3271436535397778169
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sefu-caravan-master-unfurl-map_1
+      rect:
+        serializedVersion: 2
+        x: 610
+        y: 2128
+        width: 249
+        height: 350
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 09a4285715f696ff0800000000000000
+      internalID: -42380325828801904
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sefu-caravan-master-unfurl-map_2
+      rect:
+        serializedVersion: 2
+        x: 1123
+        y: 2128
+        width: 248
+        height: 350
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: abc45ac7a4bf99330800000000000000
+      internalID: 3718279264708414650
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sefu-caravan-master-unfurl-map_3
+      rect:
+        serializedVersion: 2
+        x: 1635
+        y: 2128
+        width: 248
+        height: 350
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 00cc11873a28fc580800000000000000
+      internalID: -8804675107880317952
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sefu-caravan-master-unfurl-map_4
+      rect:
+        serializedVersion: 2
+        x: 2148
+        y: 2128
+        width: 247
+        height: 349
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c09ee1129e40f5a20800000000000000
+      internalID: 3053164471710050572
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sefu-caravan-master-unfurl-map_5
+      rect:
+        serializedVersion: 2
+        x: 2660
+        y: 2128
+        width: 247
+        height: 349
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0815cf3aa528239a0800000000000000
+      internalID: -6254793606654307968
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sefu-caravan-master-unfurl-map_6
+      rect:
+        serializedVersion: 2
+        x: 100
+        y: 1616
+        width: 248
+        height: 349
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3f9e9d5e564e421a0800000000000000
+      internalID: -6835087208142476813
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sefu-caravan-master-unfurl-map_7
+      rect:
+        serializedVersion: 2
+        x: 612
+        y: 1616
+        width: 250
+        height: 349
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f61530a355db195e0800000000000000
+      internalID: -1904532993657843345
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sefu-caravan-master-unfurl-map_8
+      rect:
+        serializedVersion: 2
+        x: 1123
+        y: 1616
+        width: 253
+        height: 349
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 748c10e7d710d12a0800000000000000
+      internalID: -6765249426744031161
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sefu-caravan-master-unfurl-map_9
+      rect:
+        serializedVersion: 2
+        x: 1635
+        y: 1616
+        width: 255
+        height: 349
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b130378d18764020800000000000000
+      internalID: 2325678325800907190
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sefu-caravan-master-unfurl-map_10
+      rect:
+        serializedVersion: 2
+        x: 2146
+        y: 1616
+        width: 258
+        height: 350
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 22ee07d5544e83e10800000000000000
+      internalID: 2177741406405193250
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sefu-caravan-master-unfurl-map_11
+      rect:
+        serializedVersion: 2
+        x: 2658
+        y: 1616
+        width: 260
+        height: 350
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6aa1c46162dc53e30800000000000000
+      internalID: 4482714567583734438
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sefu-caravan-master-unfurl-map_12
+      rect:
+        serializedVersion: 2
+        x: 97
+        y: 1104
+        width: 263
+        height: 350
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 50b803c06523bd580800000000000000
+      internalID: -8801385701612418299
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sefu-caravan-master-unfurl-map_13
+      rect:
+        serializedVersion: 2
+        x: 609
+        y: 1104
+        width: 265
+        height: 350
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a4fae95e1b7d6f070800000000000000
+      internalID: 8139930535580315466
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sefu-caravan-master-unfurl-map_14
+      rect:
+        serializedVersion: 2
+        x: 1120
+        y: 1104
+        width: 269
+        height: 351
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 56095f21b5b2a8220800000000000000
+      internalID: 2488849414235721829
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sefu-caravan-master-unfurl-map_15
+      rect:
+        serializedVersion: 2
+        x: 1632
+        y: 1104
+        width: 271
+        height: 351
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 61124837c9f023d90800000000000000
+      internalID: -7119610896291978986
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sefu-caravan-master-unfurl-map_16
+      rect:
+        serializedVersion: 2
+        x: 2143
+        y: 1104
+        width: 274
+        height: 351
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c63e72ba57af430c0800000000000000
+      internalID: -4596773936348798100
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sefu-caravan-master-unfurl-map_17
+      rect:
+        serializedVersion: 2
+        x: 2655
+        y: 1104
+        width: 276
+        height: 352
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2260de68c9c1fd6f0800000000000000
+      internalID: -657775561968646622
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sefu-caravan-master-unfurl-map_18
+      rect:
+        serializedVersion: 2
+        x: 95
+        y: 592
+        width: 278
+        height: 352
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fb7644dfa28d4d1c0800000000000000
+      internalID: -4479718050177456193
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sefu-caravan-master-unfurl-map_19
+      rect:
+        serializedVersion: 2
+        x: 607
+        y: 592
+        width: 280
+        height: 352
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b82db35f4028da520800000000000000
+      internalID: 2714969108180095627
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sefu-caravan-master-unfurl-map_20
+      rect:
+        serializedVersion: 2
+        x: 1119
+        y: 592
+        width: 282
+        height: 352
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7eecd8512b35864b0800000000000000
+      internalID: -5447011724973715737
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sefu-caravan-master-unfurl-map_21
+      rect:
+        serializedVersion: 2
+        x: 1631
+        y: 592
+        width: 284
+        height: 352
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bffbd67daa11c8080800000000000000
+      internalID: -9183946114658877445
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sefu-caravan-master-unfurl-map_22
+      rect:
+        serializedVersion: 2
+        x: 2143
+        y: 592
+        width: 285
+        height: 352
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ed0f24e0201ef0e10800000000000000
+      internalID: 2166197344733950174
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sefu-caravan-master-unfurl-map_23
+      rect:
+        serializedVersion: 2
+        x: 2656
+        y: 592
+        width: 285
+        height: 352
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7a3043a94d3fb5710800000000000000
+      internalID: 1683206980198728615
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sefu-caravan-master-unfurl-map_24
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 80
+        width: 286
+        height: 352
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c27a980224fe09fb0800000000000000
+      internalID: -4642948148526209236
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sefu-caravan-master-unfurl-map_25
+      rect:
+        serializedVersion: 2
+        x: 609
+        y: 80
+        width: 286
+        height: 351
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b452e902a6393b310800000000000000
+      internalID: 1419640391574889803
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sefu-caravan-master-unfurl-map_26
+      rect:
+        serializedVersion: 2
+        x: 1121
+        y: 80
+        width: 287
+        height: 351
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3d2212d4fd3feab90800000000000000
+      internalID: -7228572211485793581
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sefu-caravan-master-unfurl-map_27
+      rect:
+        serializedVersion: 2
+        x: 1634
+        y: 80
+        width: 286
+        height: 351
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d62adef9b5ca67870800000000000000
+      internalID: 8680314841328362093
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      sefu-caravan-master-unfurl-map_0: 3271436535397778169
+      sefu-caravan-master-unfurl-map_1: -42380325828801904
+      sefu-caravan-master-unfurl-map_10: 2177741406405193250
+      sefu-caravan-master-unfurl-map_11: 4482714567583734438
+      sefu-caravan-master-unfurl-map_12: -8801385701612418299
+      sefu-caravan-master-unfurl-map_13: 8139930535580315466
+      sefu-caravan-master-unfurl-map_14: 2488849414235721829
+      sefu-caravan-master-unfurl-map_15: -7119610896291978986
+      sefu-caravan-master-unfurl-map_16: -4596773936348798100
+      sefu-caravan-master-unfurl-map_17: -657775561968646622
+      sefu-caravan-master-unfurl-map_18: -4479718050177456193
+      sefu-caravan-master-unfurl-map_19: 2714969108180095627
+      sefu-caravan-master-unfurl-map_2: 3718279264708414650
+      sefu-caravan-master-unfurl-map_20: -5447011724973715737
+      sefu-caravan-master-unfurl-map_21: -9183946114658877445
+      sefu-caravan-master-unfurl-map_22: 2166197344733950174
+      sefu-caravan-master-unfurl-map_23: 1683206980198728615
+      sefu-caravan-master-unfurl-map_24: -4642948148526209236
+      sefu-caravan-master-unfurl-map_25: 1419640391574889803
+      sefu-caravan-master-unfurl-map_26: -7228572211485793581
+      sefu-caravan-master-unfurl-map_27: 8680314841328362093
+      sefu-caravan-master-unfurl-map_3: -8804675107880317952
+      sefu-caravan-master-unfurl-map_4: 3053164471710050572
+      sefu-caravan-master-unfurl-map_5: -6254793606654307968
+      sefu-caravan-master-unfurl-map_6: -6835087208142476813
+      sefu-caravan-master-unfurl-map_7: -1904532993657843345
+      sefu-caravan-master-unfurl-map_8: -6765249426744031161
+      sefu-caravan-master-unfurl-map_9: 2325678325800907190
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

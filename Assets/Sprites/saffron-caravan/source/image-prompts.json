@@ -1,0 +1,18 @@
+{
+  "mode": "built-in image_gen",
+  "localOnly": true,
+  "images": [
+    {
+      "pack": "saffron-caravan",
+      "id": "spice-arcade",
+      "prompt": "Use case: stylized-concept. Asset type: finished16:9 landscape game environment background for saffron-caravan. A fantastical caravan trading arcade with scalloped warm-ivory arches, silk awnings and distant spice stalls, patterned hanging textiles and a broad clear foreground terrace. Style/medium: Ornate illuminated storybook miniature, flattened elegant perspective, fine original curling paisley/floral ornament, saffron plum cinnabar turquoise and restrained gold-leaf-like accents, delicate hand-drawn contour, no photorealism. Composition: side-view game stage,1920x1080 landscape, open lower half for separate animated assets. One continuous polished non-pixel scene. No characters, animals, creatures, people, figures, typography, text, letters, logos, HUD, UI, watermark or collage.",
+      "source": "/Users/michael/.codex/generated_images/01a164b5-9c09-7060-829a-974aaf3a2a81/exec-57433606-dc4d-4a23-a093-85bf8037355b.png"
+    },
+    {
+      "pack": "saffron-caravan",
+      "id": "silken-courtyard",
+      "prompt": "Use case: stylized-concept. Asset type: finished16:9 landscape game environment background for saffron-caravan. A quiet caravanserai courtyard with silk canopies, a shallow distant octagonal pool, elaborate balcony screens and patterned columns, clear open lower terrace for independent caravan characters. Style/medium: Lavish miniature-manuscript illustration with flattened decorative perspective, refined curved floral vines, saffron ivory plum and turquoise, warm gold pigment accents and soft paper texture; original fantasy architecture. Composition: side-view game stage,1920x1080 landscape, open lower half for separate animated assets. One continuous polished non-pixel scene. No characters, animals, creatures, people, figures, typography, text, letters, logos, HUD, UI, watermark or collage.",
+      "source": "/Users/michael/.codex/generated_images/01a164b5-9c09-7060-829a-974aaf3a2a81/exec-3001fc43-3f6a-4aac-a8de-a0050b37d17c.png"
+    }
+  ]
+}

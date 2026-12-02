@@ -1,0 +1,962 @@
+fileFormatVersion: 2
+guid: 0f65dbd1d2848b745a49a6efb7e8e2ed
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 263048043981468875
+    second: silk-loom-weave_0
+  - first:
+      213: -2625608421872958104
+    second: silk-loom-weave_1
+  - first:
+      213: -5875360975649740716
+    second: silk-loom-weave_2
+  - first:
+      213: -6586068279802410797
+    second: silk-loom-weave_3
+  - first:
+      213: 4023880651015381082
+    second: silk-loom-weave_4
+  - first:
+      213: 4939732600253675670
+    second: silk-loom-weave_5
+  - first:
+      213: 931901237788713093
+    second: silk-loom-weave_6
+  - first:
+      213: -5466525294918731035
+    second: silk-loom-weave_7
+  - first:
+      213: 6603656873322654620
+    second: silk-loom-weave_8
+  - first:
+      213: 6459376256004503733
+    second: silk-loom-weave_9
+  - first:
+      213: 4597983863779197047
+    second: silk-loom-weave_10
+  - first:
+      213: -7505052275784856747
+    second: silk-loom-weave_11
+  - first:
+      213: -3554574980646220552
+    second: silk-loom-weave_12
+  - first:
+      213: -266956529651463386
+    second: silk-loom-weave_13
+  - first:
+      213: 7292120445534440823
+    second: silk-loom-weave_14
+  - first:
+      213: 4883212060998562864
+    second: silk-loom-weave_15
+  - first:
+      213: 4520738014869643094
+    second: silk-loom-weave_16
+  - first:
+      213: 8840175838603284322
+    second: silk-loom-weave_17
+  - first:
+      213: -4261588282528685668
+    second: silk-loom-weave_18
+  - first:
+      213: 7555504637108167172
+    second: silk-loom-weave_19
+  - first:
+      213: -2282872174496027543
+    second: silk-loom-weave_20
+  - first:
+      213: -7335737302694801806
+    second: silk-loom-weave_21
+  - first:
+      213: 7502613322369132707
+    second: silk-loom-weave_22
+  - first:
+      213: 1111925155363030172
+    second: silk-loom-weave_23
+  - first:
+      213: 7081532173218024626
+    second: silk-loom-weave_24
+  - first:
+      213: -4323284429822234074
+    second: silk-loom-weave_25
+  - first:
+      213: -2328291287259344757
+    second: silk-loom-weave_26
+  - first:
+      213: -213302965244683381
+    second: silk-loom-weave_27
+  - first:
+      213: -4970913450036476776
+    second: silk-loom-weave_28
+  - first:
+      213: -11994825583567300
+    second: silk-loom-weave_29
+  - first:
+      213: 8771119031643199315
+    second: silk-loom-weave_30
+  - first:
+      213: 2619993077635506364
+    second: silk-loom-weave_31
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 1
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: silk-loom-weave_0
+      rect:
+        serializedVersion: 2
+        x: 100
+        y: 2646
+        width: 310
+        height: 316
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bc470646dc886a300800000000000000
+      internalID: 263048043981468875
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: silk-loom-weave_1
+      rect:
+        serializedVersion: 2
+        x: 612
+        y: 2646
+        width: 310
+        height: 316
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8650df62d07ff8bd0800000000000000
+      internalID: -2625608421872958104
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: silk-loom-weave_2
+      rect:
+        serializedVersion: 2
+        x: 1124
+        y: 2646
+        width: 310
+        height: 316
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 45864375256867ea0800000000000000
+      internalID: -5875360975649740716
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: silk-loom-weave_3
+      rect:
+        serializedVersion: 2
+        x: 1636
+        y: 2646
+        width: 310
+        height: 316
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3d8c8e34bc59994a0800000000000000
+      internalID: -6586068279802410797
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: silk-loom-weave_4
+      rect:
+        serializedVersion: 2
+        x: 2148
+        y: 2646
+        width: 310
+        height: 316
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a50e656f122b7d730800000000000000
+      internalID: 4023880651015381082
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: silk-loom-weave_5
+      rect:
+        serializedVersion: 2
+        x: 2660
+        y: 2646
+        width: 310
+        height: 316
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 698798bc0a47d8440800000000000000
+      internalID: 4939732600253675670
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: silk-loom-weave_6
+      rect:
+        serializedVersion: 2
+        x: 100
+        y: 2134
+        width: 310
+        height: 316
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 580a4240d37ceec00800000000000000
+      internalID: 931901237788713093
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: silk-loom-weave_7
+      rect:
+        serializedVersion: 2
+        x: 612
+        y: 2134
+        width: 310
+        height: 316
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5ea7ea805300324b0800000000000000
+      internalID: -5466525294918731035
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: silk-loom-weave_8
+      rect:
+        serializedVersion: 2
+        x: 1124
+        y: 2134
+        width: 310
+        height: 316
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c9ba6f840f6e4ab50800000000000000
+      internalID: 6603656873322654620
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: silk-loom-weave_9
+      rect:
+        serializedVersion: 2
+        x: 1636
+        y: 2134
+        width: 310
+        height: 316
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5b8bdb94b7054a950800000000000000
+      internalID: 6459376256004503733
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: silk-loom-weave_10
+      rect:
+        serializedVersion: 2
+        x: 2148
+        y: 2134
+        width: 310
+        height: 316
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 770898386f15fcf30800000000000000
+      internalID: 4597983863779197047
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: silk-loom-weave_11
+      rect:
+        serializedVersion: 2
+        x: 2660
+        y: 2134
+        width: 310
+        height: 316
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 55b4b19f7b2b8d790800000000000000
+      internalID: -7505052275784856747
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: silk-loom-weave_12
+      rect:
+        serializedVersion: 2
+        x: 100
+        y: 1622
+        width: 310
+        height: 316
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8fc471753ec9baec0800000000000000
+      internalID: -3554574980646220552
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: silk-loom-weave_13
+      rect:
+        serializedVersion: 2
+        x: 612
+        y: 1622
+        width: 310
+        height: 316
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 62b47af53749b4cf0800000000000000
+      internalID: -266956529651463386
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: silk-loom-weave_14
+      rect:
+        serializedVersion: 2
+        x: 1124
+        y: 1622
+        width: 310
+        height: 316
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 77d817fe8e0d23560800000000000000
+      internalID: 7292120445534440823
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: silk-loom-weave_15
+      rect:
+        serializedVersion: 2
+        x: 1636
+        y: 1622
+        width: 310
+        height: 316
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 034f8b24f77a4c340800000000000000
+      internalID: 4883212060998562864
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: silk-loom-weave_16
+      rect:
+        serializedVersion: 2
+        x: 2148
+        y: 1622
+        width: 310
+        height: 316
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 65fd8eac543ecbe30800000000000000
+      internalID: 4520738014869643094
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: silk-loom-weave_17
+      rect:
+        serializedVersion: 2
+        x: 2660
+        y: 1622
+        width: 310
+        height: 316
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 26f80f3861d9eaa70800000000000000
+      internalID: 8840175838603284322
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: silk-loom-weave_18
+      rect:
+        serializedVersion: 2
+        x: 100
+        y: 1110
+        width: 310
+        height: 316
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c9129e0390ccbd4c0800000000000000
+      internalID: -4261588282528685668
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: silk-loom-weave_19
+      rect:
+        serializedVersion: 2
+        x: 612
+        y: 1110
+        width: 310
+        height: 316
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 40226a9cf6b8ad860800000000000000
+      internalID: 7555504637108167172
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: silk-loom-weave_20
+      rect:
+        serializedVersion: 2
+        x: 1124
+        y: 1110
+        width: 310
+        height: 316
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 96c6a8b3adb9150e0800000000000000
+      internalID: -2282872174496027543
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: silk-loom-weave_21
+      rect:
+        serializedVersion: 2
+        x: 1636
+        y: 1110
+        width: 310
+        height: 316
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 27e4b432ac9323a90800000000000000
+      internalID: -7335737302694801806
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: silk-loom-weave_22
+      rect:
+        serializedVersion: 2
+        x: 2148
+        y: 1110
+        width: 310
+        height: 316
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3a8eceee013ae1860800000000000000
+      internalID: 7502613322369132707
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: silk-loom-weave_23
+      rect:
+        serializedVersion: 2
+        x: 2660
+        y: 1110
+        width: 310
+        height: 316
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c940c3e990a5e6f00800000000000000
+      internalID: 1111925155363030172
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: silk-loom-weave_24
+      rect:
+        serializedVersion: 2
+        x: 100
+        y: 598
+        width: 310
+        height: 316
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2bc0922fdf7a64260800000000000000
+      internalID: 7081532173218024626
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: silk-loom-weave_25
+      rect:
+        serializedVersion: 2
+        x: 612
+        y: 598
+        width: 310
+        height: 316
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 622f77187bb9004c0800000000000000
+      internalID: -4323284429822234074
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: silk-loom-weave_26
+      rect:
+        serializedVersion: 2
+        x: 1124
+        y: 598
+        width: 310
+        height: 316
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b801549f86f30bfd0800000000000000
+      internalID: -2328291287259344757
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: silk-loom-weave_27
+      rect:
+        serializedVersion: 2
+        x: 1636
+        y: 598
+        width: 310
+        height: 316
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b8b9d0f45123a0df0800000000000000
+      internalID: -213302965244683381
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: silk-loom-weave_28
+      rect:
+        serializedVersion: 2
+        x: 2148
+        y: 598
+        width: 310
+        height: 316
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8944d51ed84c30bb0800000000000000
+      internalID: -4970913450036476776
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: silk-loom-weave_29
+      rect:
+        serializedVersion: 2
+        x: 2660
+        y: 598
+        width: 310
+        height: 316
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c3ed2f905c265dff0800000000000000
+      internalID: -11994825583567300
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: silk-loom-weave_30
+      rect:
+        serializedVersion: 2
+        x: 100
+        y: 86
+        width: 310
+        height: 316
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 357d2c3b94649b970800000000000000
+      internalID: 8771119031643199315
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: silk-loom-weave_31
+      rect:
+        serializedVersion: 2
+        x: 612
+        y: 86
+        width: 310
+        height: 316
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cb06272a2d51c5420800000000000000
+      internalID: 2619993077635506364
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      silk-loom-weave_0: 263048043981468875
+      silk-loom-weave_1: -2625608421872958104
+      silk-loom-weave_10: 4597983863779197047
+      silk-loom-weave_11: -7505052275784856747
+      silk-loom-weave_12: -3554574980646220552
+      silk-loom-weave_13: -266956529651463386
+      silk-loom-weave_14: 7292120445534440823
+      silk-loom-weave_15: 4883212060998562864
+      silk-loom-weave_16: 4520738014869643094
+      silk-loom-weave_17: 8840175838603284322
+      silk-loom-weave_18: -4261588282528685668
+      silk-loom-weave_19: 7555504637108167172
+      silk-loom-weave_2: -5875360975649740716
+      silk-loom-weave_20: -2282872174496027543
+      silk-loom-weave_21: -7335737302694801806
+      silk-loom-weave_22: 7502613322369132707
+      silk-loom-weave_23: 1111925155363030172
+      silk-loom-weave_24: 7081532173218024626
+      silk-loom-weave_25: -4323284429822234074
+      silk-loom-weave_26: -2328291287259344757
+      silk-loom-weave_27: -213302965244683381
+      silk-loom-weave_28: -4970913450036476776
+      silk-loom-weave_29: -11994825583567300
+      silk-loom-weave_3: -6586068279802410797
+      silk-loom-weave_30: 8771119031643199315
+      silk-loom-weave_31: 2619993077635506364
+      silk-loom-weave_4: 4023880651015381082
+      silk-loom-weave_5: 4939732600253675670
+      silk-loom-weave_6: 931901237788713093
+      silk-loom-weave_7: -5466525294918731035
+      silk-loom-weave_8: 6603656873322654620
+      silk-loom-weave_9: 6459376256004503733
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
